@@ -3,6 +3,7 @@ package net.creepyforest.coregregation.api.materials;
 import com.gregtechceu.gtceu.api.data.chemical.material.Material;
 import com.gregtechceu.gtceu.api.data.chemical.material.info.MaterialFlags;
 import com.gregtechceu.gtceu.api.data.chemical.material.info.MaterialIconSet;
+import com.gregtechceu.gtceu.common.data.GTElements;
 import com.gregtechceu.gtceu.common.data.GTMaterials;
 import net.creepyforest.coregregation.CoreGregation;
 
@@ -19,6 +20,14 @@ public class CoreGregationMaterials {
     public static Material Scorchia;
     public static Material Veridium;
     public static Material EnamelSlurry;
+
+    //intermediate stuff/ byproducts
+
+    //tantalum line
+    public static Material Ta2O5;  //sorry not sorry for using chemical names
+    public static Material H2TaF7;
+    public static Material MnF2;
+
 
 
 
@@ -72,5 +81,28 @@ public class CoreGregationMaterials {
                 .dust()
                 .color(0x568C78).secondaryColor(0x82B39A).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
+
+
+
+        Ta2O5 = new Material.Builder(CoreGregation.id("tantalum_pentoxide"))
+                .components(GTMaterials.Oxygen, 5, GTMaterials.Tantalum, 2)
+                .dust()
+                .color(0x7A8699).secondaryColor(0x4E5059).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+        H2TaF7 = new Material.Builder(CoreGregation.id("heptafluorotantalitic_acid"))
+                .components(GTMaterials.Hydrogen, 2, GTMaterials.Tantalum, 1, GTMaterials.Fluorine, 7)
+                .fluid()
+                .color(0x1A458F).secondaryColor(0x0F2752).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+        MnF2 = new Material.Builder(CoreGregation.id("manganese_ii_fluoride"))
+                .components(GTMaterials.Manganese, 1, GTMaterials.Fluorine, 2)
+                .dust()
+                .color(0xE6B5E3).secondaryColor(0x856785).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+
+
+
+
+
     }
 }
