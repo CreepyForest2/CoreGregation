@@ -3,6 +3,8 @@ package net.creepyforest.coregregation.api.materials;
 import com.gregtechceu.gtceu.api.data.chemical.material.Material;
 import com.gregtechceu.gtceu.api.data.chemical.material.info.MaterialFlags;
 import com.gregtechceu.gtceu.api.data.chemical.material.info.MaterialIconSet;
+import com.gregtechceu.gtceu.api.fluids.FluidBuilder;
+import com.gregtechceu.gtceu.api.fluids.attribute.FluidAttributes;
 import com.gregtechceu.gtceu.common.data.GTElements;
 import com.gregtechceu.gtceu.common.data.GTMaterials;
 import net.creepyforest.coregregation.CoreGregation;
@@ -20,13 +22,15 @@ public class CoreGregationMaterials {
     public static Material Scorchia;
     public static Material Veridium;
     public static Material EnamelSlurry;
+    public static Material PhosphorousDopedSilicon;
 
-    //intermediate stuff/ byproducts
-
+    //intermediate stuff/byproducts
     //tantalum line
     public static Material Ta2O5;  //sorry not sorry for using chemical names
     public static Material H2TaF7;
     public static Material MnF2;
+    public static Material NH4F;
+    public static Material Ta2O5H2O5;
 
 
 
@@ -43,15 +47,13 @@ public class CoreGregationMaterials {
                 .color(0xC7ABA7).secondaryColor(0xDECDC8).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
         MicaPaste = new Material.Builder(CoreGregation.id("mica_paste"))
-                .fluid()
+                .liquid()
                 .color(0xCC8BC7).secondaryColor(0xA9DA).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
         EnamelSlurry = new Material.Builder(CoreGregation.id("enamel_slurry"))
-                .fluid()
+                .liquid()
                 .color(0xA5CDFA).secondaryColor(0xB4D5FA).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
-
-
 
         Asurine = new Material.Builder(CoreGregation.id("asurine"))
                 .dust()
@@ -82,26 +84,46 @@ public class CoreGregationMaterials {
                 .color(0x568C78).secondaryColor(0x82B39A).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
 
+        PhosphorousDopedSilicon = new Material.Builder(CoreGregation.id("phosphorous_doped_silicon"))
+                .ingot()
+                .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
+                .color(0x568C78).secondaryColor(0x82B39A).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+
+
+
+
 
 
         Ta2O5 = new Material.Builder(CoreGregation.id("tantalum_pentoxide"))
-                .components(GTMaterials.Oxygen, 5, GTMaterials.Tantalum, 2)
+                .components(GTMaterials.Tantalum, 2, GTMaterials.Oxygen, 5)
                 .dust()
                 .color(0x7A8699).secondaryColor(0x4E5059).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
         H2TaF7 = new Material.Builder(CoreGregation.id("heptafluorotantalitic_acid"))
                 .components(GTMaterials.Hydrogen, 2, GTMaterials.Tantalum, 1, GTMaterials.Fluorine, 7)
-                .fluid()
+                .liquid(new FluidBuilder().attribute(FluidAttributes.ACID))
                 .color(0x1A458F).secondaryColor(0x0F2752).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
-        MnF2 = new Material.Builder(CoreGregation.id("manganese_ii_fluoride"))
+        MnF2 = new Material.Builder(CoreGregation.id("manganese_difluoride"))
                 .components(GTMaterials.Manganese, 1, GTMaterials.Fluorine, 2)
                 .dust()
                 .color(0xE6B5E3).secondaryColor(0x856785).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
+        Ta2O5H2O5 = new Material.Builder(CoreGregation.id("hydrated_tantalum_pentoxide"))
+                .components(CoreGregationMaterials.Ta2O5, 1, GTMaterials.Water, 5)
+                .dust()
+                .color(0xF2F0DC).secondaryColor(0xB8B6A5).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+        NH4F = new Material.Builder(CoreGregation.id("ammonium_fluoride"))
+                .components(GTMaterials.Nitrogen, 1, GTMaterials.Hydrogen, 4, GTMaterials.Fluorine, 1)
+                .dust()
+                .color(0x6E6EBF).secondaryColor(0x61617A).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
 
 
 
+        //adauga silicon steel in ev ebf kanthal
 
 
     }
