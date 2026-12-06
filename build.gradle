@@ -180,8 +180,8 @@ dependencies {
     //other
     modImplementation("curse.maven:farmers-delight-398521:8007609")
 
-    // Carpet: NeoForged - unofficial Forge port of gnembon's Carpet mod (1.0.8, Forge 1.20.1)
     modImplementation("maven.modrinth:XqqOkvZz:XMYeNIOx")
+
 
     // lombok
     compileOnly 'org.projectlombok:lombok:1.18.24'

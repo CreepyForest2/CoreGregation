@@ -9,6 +9,7 @@ import com.gregtechceu.gtceu.api.pattern.FactoryBlockPattern;
 import com.gregtechceu.gtceu.api.pattern.Predicates;
 import com.gregtechceu.gtceu.common.data.GTBlocks;
 import com.gregtechceu.gtceu.common.data.GTMaterials;
+import com.gregtechceu.gtceu.common.data.machines.GTMultiMachines;
 import com.gregtechceu.gtceu.common.data.models.GTMachineModels;
 import net.creepyforest.coregregation.common.blocks.CoreGregationBlocks;
 import net.creepyforest.coregregation.api.recipe.CoreGregationRecipeTypes;
@@ -58,6 +59,7 @@ public class CasingProductionLine {
 
 
     public static void init() {
+
     }
 }
 

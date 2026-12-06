@@ -22,7 +22,7 @@ public class CoreGregationMaterials {
     public static Material Scorchia;
     public static Material Veridium;
     public static Material EnamelSlurry;
-    public static Material PhosphorousDopedSilicon;
+    public static Material SiliconCarbide;
 
     //intermediate stuff/byproducts
     //tantalum line
@@ -31,6 +31,7 @@ public class CoreGregationMaterials {
     public static Material MnF2;
     public static Material NH4F;
     public static Material Ta2O5H2O5;
+    public static Material HClSi3;
 
 
 
@@ -84,10 +85,17 @@ public class CoreGregationMaterials {
                 .color(0x568C78).secondaryColor(0x82B39A).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
 
-        PhosphorousDopedSilicon = new Material.Builder(CoreGregation.id("phosphorous_doped_silicon"))
+        SiliconCarbide = new Material.Builder(CoreGregation.id("silicon_carbide"))
+                .components(GTMaterials.Silicon, 1, GTMaterials.Carbon, 1)
                 .ingot()
                 .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
-                .color(0x568C78).secondaryColor(0x82B39A).iconSet(MaterialIconSet.SHINY)
+                .color(0x6D6D70).secondaryColor(0x2E2A2A).iconSet(MaterialIconSet.METALLIC)
+                .buildAndRegister();
+
+        HClSi3 = new Material.Builder(CoreGregation.id("trichlorosilane"))
+                .components(GTMaterials.Hydrogen, 1, GTMaterials.Chlorine, 3, GTMaterials.Silicon, 1)
+                .liquid()
+                .color(0xEBEDDD).secondaryColor(0xC4C7B5).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
 
 
@@ -116,7 +124,7 @@ public class CoreGregationMaterials {
                 .color(0xF2F0DC).secondaryColor(0xB8B6A5).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
         NH4F = new Material.Builder(CoreGregation.id("ammonium_fluoride"))
-                .components(GTMaterials.Nitrogen, 1, GTMaterials.Hydrogen, 4, GTMaterials.Fluorine, 1)
+                .components(GTMaterials.Ammonia, 3, GTMaterials.HydrofluoricAcid, 1)
                 .dust()
                 .color(0x6E6EBF).secondaryColor(0x61617A).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();

@@ -66,7 +66,7 @@ public class CoreGregationItems {
     static {
         NETHER_PORTAL_ACTIVATOR_ITEM = REGISTRATE.item("nether_portal_activator", Item::new).lang("Nether Portal Activator").register();
         CONTAMINATED_SILICON_BOULE = REGISTRATE.item("contaminated_silicon_boule", Item::new).lang("Contaminated Silicon Boule").register();
-        METALLURGICAL_SILICON = REGISTRATE.item("metallurgical_silicon", Item::new).lang("Metallurgical Silicon").model(NonNullBiConsumer.noop()).register();
+        METALLURGICAL_SILICON = REGISTRATE.item("metallurgical_silicon", Item::new).lang("Metallurgical Silicon").register();
         FLINT_SHARD = REGISTRATE.item("flint_shard", Item::new).lang("Flint Shard").register();
         PLANT_FIBER = REGISTRATE.item("plant_fiber", Item::new).lang("Plant Fiber").register();
         PLANT_STRING = REGISTRATE.item("plant_string", Item::new).lang("Plant String").register();

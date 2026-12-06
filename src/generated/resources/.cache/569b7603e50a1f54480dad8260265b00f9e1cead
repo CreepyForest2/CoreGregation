@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-15T16:30:32.854304	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+// 1.20.1	2026-12-06T14:26:00.1631749	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
 09577893109becf7d92608d352814351e8b23ec6 assets/coregregation/blockstates/bloomery.json
 8e36a11e7d8aaceec693847f58cb01662328d581 assets/coregregation/blockstates/casing_assembling_mechanism.json
 0e3323ffcd4d3ca1b4c3f33392292f6de0570d60 assets/coregregation/blockstates/casing_production_line.json
@@ -29,8 +29,8 @@ adf92dfaf55494b592816f7f59f1e4e367c8c173 assets/coregregation/blockstates/uiv_br
 fc604d7ad7866df6aee30a7292f80486172a13cf assets/coregregation/blockstates/uv_brass_puncher.json
 1ca066133021460fcff6d80f8c8fda5c4e6ae1c6 assets/coregregation/blockstates/uxv_brass_puncher.json
 a6246a465c13763a0b55c514a71e26928323f848 assets/coregregation/blockstates/zpm_brass_puncher.json
-12cb87f46136a2d4180ab43a4d376df584081674 assets/coregregation/lang/en_ud.json
-e6f0d512992886a8c0ae3760e9f24518ad066df3 assets/coregregation/lang/en_us.json
+dde49b20a42933db6ea33cef5ec04166ee154fed assets/coregregation/lang/en_ud.json
+56c174f2a44f70e9391b0daabc3f388f329f5ee5 assets/coregregation/lang/en_us.json
 d784cdac7d96945d55cb982913eb7ea335bc0dd7 assets/coregregation/models/block/machine/bloomery.json
 fb3f3d92be4f1bd6fd5f0346759a85d020c23776 assets/coregregation/models/block/machine/casing_production_line.json
 57942460cbbd946da33147860b92bc54407c5c1b assets/coregregation/models/block/machine/cooking_pot.json
@@ -94,6 +94,7 @@ b011a8870cc7e795b4cb7a1065f9bad12f0e93b4 assets/coregregation/models/item/luv_br
 e3406d5453c24676487968969c3bec8c5fa98203 assets/coregregation/models/item/medium_sized_brass_casing_disk.json
 d57a8833ec926bbd9f0e8dc49031d32e336a0326 assets/coregregation/models/item/medium_sized_copper_bullet_disk.json
 ce6df88c520b94316c27930304afdec0cd3e1b1a assets/coregregation/models/item/medium_sized_steel_casing_disk.json
+e9f4f741b51d7381bc2f5774ef6b21d40bf57803 assets/coregregation/models/item/metallurgical_silicon.json
 5f59fa85be87ce456c1ed5480217e9323a67fd79 assets/coregregation/models/item/mica_insulator_foil.json
 ec9c81e4f1f98618fd0969bd2e7e5ef1c235a33c assets/coregregation/models/item/mica_insulator_sheet.json
 96c3b873381c7d5e1f20d8c4bd9fdbb56a0b2d00 assets/coregregation/models/item/mv_brass_puncher.json
