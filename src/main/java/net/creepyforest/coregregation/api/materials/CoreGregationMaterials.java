@@ -24,14 +24,16 @@ public class CoreGregationMaterials {
     public static Material EnamelSlurry;
     public static Material SiliconCarbide;
 
-    //intermediate stuff/byproducts
     //tantalum line
     public static Material Ta2O5;  //sorry not sorry for using chemical names
     public static Material H2TaF7;
     public static Material MnF2;
     public static Material NH4F;
     public static Material Ta2O5H2O5;
+
+    //silicon libe
     public static Material HClSi3;
+    public static Material MetallurgicalSilicon;
 
 
 
@@ -92,17 +94,22 @@ public class CoreGregationMaterials {
                 .color(0x6D6D70).secondaryColor(0x2E2A2A).iconSet(MaterialIconSet.METALLIC)
                 .buildAndRegister();
 
+        //silicon
         HClSi3 = new Material.Builder(CoreGregation.id("trichlorosilane"))
                 .components(GTMaterials.Hydrogen, 1, GTMaterials.Chlorine, 3, GTMaterials.Silicon, 1)
                 .liquid()
                 .color(0xEBEDDD).secondaryColor(0xC4C7B5).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+        MetallurgicalSilicon = new Material.Builder(CoreGregation.id("metallurgical_silicon"))
+                .dust()
+                .color(0x808080).secondaryColor(0x696969).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
 
 
 
 
 
-
+        //tantalum
         Ta2O5 = new Material.Builder(CoreGregation.id("tantalum_pentoxide"))
                 .components(GTMaterials.Tantalum, 2, GTMaterials.Oxygen, 5)
                 .dust()
