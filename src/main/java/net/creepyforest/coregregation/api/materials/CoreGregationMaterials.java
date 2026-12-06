@@ -32,8 +32,10 @@ public class CoreGregationMaterials {
     public static Material Ta2O5H2O5;
 
     //silicon libe
-    public static Material HClSi3;
-    public static Material MetallurgicalSilicon;
+    public static Material SiCl4;
+    public static Material PolySi;
+    public static Material MonoSi;
+
 
 
 
@@ -95,16 +97,23 @@ public class CoreGregationMaterials {
                 .buildAndRegister();
 
         //silicon
-        HClSi3 = new Material.Builder(CoreGregation.id("trichlorosilane"))
-                .components(GTMaterials.Hydrogen, 1, GTMaterials.Chlorine, 3, GTMaterials.Silicon, 1)
+        PolySi = new Material.Builder(CoreGregation.id("polycrystalline_silicon"))
+                .components(GTMaterials.Silicon, 1)
+                .ingot()
+                .flags(MaterialFlags.GENERATE_LONG_ROD, MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
+                .color(0x9C9C9C).secondaryColor(0x303030).iconSet(MaterialIconSet.METALLIC)
+                .buildAndRegister();
+        MonoSi = new Material.Builder(CoreGregation.id("monocrystalline_silicon"))
+                .components(GTMaterials.Silicon, 1)
+                .ingot()
+                .flags(MaterialFlags.GENERATE_LONG_ROD, MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
+                .color(0x525252).secondaryColor(0x303030).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+        SiCl4 = new Material.Builder(CoreGregation.id("silicon_tetrachloride"))
+                .components(GTMaterials.Silicon, 1, GTMaterials.Chlorine, 4)
                 .liquid()
-                .color(0xEBEDDD).secondaryColor(0xC4C7B5).iconSet(MaterialIconSet.SHINY)
+                .color(0xDFF2C2).secondaryColor(0xCBD9AD).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
-        MetallurgicalSilicon = new Material.Builder(CoreGregation.id("metallurgical_silicon"))
-                .dust()
-                .color(0x808080).secondaryColor(0x696969).iconSet(MaterialIconSet.SHINY)
-                .buildAndRegister();
-
 
 
 
