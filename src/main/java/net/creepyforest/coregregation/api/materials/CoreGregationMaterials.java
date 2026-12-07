@@ -31,8 +31,8 @@ public class CoreGregationMaterials {
     public static Material NH4F;
     public static Material Ta2O5H2O5;
 
-    //silicon libe
-    public static Material SiCl4;
+    //silicon line
+    public static Material HSiCl3;
     public static Material PolySi;
     public static Material MonoSi;
 
@@ -89,11 +89,13 @@ public class CoreGregationMaterials {
                 .color(0x568C78).secondaryColor(0x82B39A).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
 
+
+
         SiliconCarbide = new Material.Builder(CoreGregation.id("silicon_carbide"))
                 .components(GTMaterials.Silicon, 1, GTMaterials.Carbon, 1)
                 .ingot()
                 .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
-                .color(0x6D6D70).secondaryColor(0x2E2A2A).iconSet(MaterialIconSet.METALLIC)
+                .color(0x616161).secondaryColor(0x404040).iconSet(MaterialIconSet.METALLIC)
                 .buildAndRegister();
 
         //silicon
@@ -109,8 +111,8 @@ public class CoreGregationMaterials {
                 .flags(MaterialFlags.GENERATE_LONG_ROD, MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
                 .color(0x525252).secondaryColor(0x303030).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
-        SiCl4 = new Material.Builder(CoreGregation.id("silicon_tetrachloride"))
-                .components(GTMaterials.Silicon, 1, GTMaterials.Chlorine, 4)
+        HSiCl3 = new Material.Builder(CoreGregation.id("trichlorosilane"))
+                .components(GTMaterials.Hydrogen, 1, GTMaterials.Silicon, 1, GTMaterials.Chlorine, 3)
                 .liquid()
                 .color(0xDFF2C2).secondaryColor(0xCBD9AD).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();

@@ -59,7 +59,7 @@ public class CoreGregationLangHandler extends com.gregtechceu.gtceu.data.lang.La
 
 
         //other
-        provider.add("coregregation.silicon_boule_tooltip", "§8Don't ask why this item is not from GregTech...");
+        provider.add("material.gtceu.silicon", "Metallurgical Silicon");
     }
 
 
