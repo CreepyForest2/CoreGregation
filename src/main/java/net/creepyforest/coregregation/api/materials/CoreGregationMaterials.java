@@ -33,6 +33,7 @@ public class CoreGregationMaterials {
 
     //silicon line
     public static Material HSiCl3;
+    public static Material SiCl4;
     public static Material PolySi;
     public static Material MonoSi;
 
@@ -112,6 +113,11 @@ public class CoreGregationMaterials {
                 .color(0x525252).secondaryColor(0x303030).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
         HSiCl3 = new Material.Builder(CoreGregation.id("trichlorosilane"))
+                .components(GTMaterials.Hydrogen, 1, GTMaterials.Silicon, 1, GTMaterials.Chlorine, 3)
+                .liquid()
+                .color(0xDFF2C2).secondaryColor(0xCBD9AD).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+        SiCl4 = new Material.Builder(CoreGregation.id("silicon_tetrachloride"))
                 .components(GTMaterials.Hydrogen, 1, GTMaterials.Silicon, 1, GTMaterials.Chlorine, 3)
                 .liquid()
                 .color(0xDFF2C2).secondaryColor(0xCBD9AD).iconSet(MaterialIconSet.SHINY)

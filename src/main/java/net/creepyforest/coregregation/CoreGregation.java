@@ -14,6 +14,7 @@
     import net.creepyforest.coregregation.api.machine.multiblock.MultiBlockMachineInit;
     import net.creepyforest.coregregation.api.machine.part.CoreGregationPartAbility;
     import net.creepyforest.coregregation.api.materials.ores.CoreGregationOres;
+    import net.creepyforest.coregregation.api.recipe.RecipeTypeModification;
     import net.creepyforest.coregregation.client.ScreenEvents;
     import net.creepyforest.coregregation.common.CoreGregationCreativeModeTabs;
     import net.creepyforest.coregregation.common.MissingMappings;
@@ -146,8 +147,12 @@
 
 
 
+
+
+
         public void registerRecipeTypes(GTCEuAPI.RegisterEvent<ResourceLocation, GTRecipeType> event) {
             CoreGregationRecipeTypes.init();
+            RecipeTypeModification.init();
         }
 
         private void registerMachines(GTCEuAPI.RegisterEvent<ResourceLocation, MachineDefinition> event) {
