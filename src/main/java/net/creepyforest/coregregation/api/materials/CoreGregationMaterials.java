@@ -102,13 +102,13 @@ public class CoreGregationMaterials {
         //silicon
         PolySi = new Material.Builder(CoreGregation.id("polycrystalline_silicon"))
                 .components(GTMaterials.Silicon, 1)
-                .ingot()
+                .ingot().blast(2300)
                 .flags(MaterialFlags.GENERATE_LONG_ROD, MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
                 .color(0x9C9C9C).secondaryColor(0x303030).iconSet(MaterialIconSet.METALLIC)
                 .buildAndRegister();
         MonoSi = new Material.Builder(CoreGregation.id("monocrystalline_silicon"))
                 .components(GTMaterials.Silicon, 1)
-                .ingot()
+                .ingot().blast(2300)
                 .flags(MaterialFlags.GENERATE_LONG_ROD, MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
                 .color(0x525252).secondaryColor(0x303030).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();

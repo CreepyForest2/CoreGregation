@@ -57,6 +57,7 @@ public class CoreGregationItems {
     public static ItemEntry<HoeItem> FLINT_HOE;
     public static ItemEntry<FireStarterItem> FIRE_STARTER;
     public static ItemEntry<SwordItem> FLINT_SAW;
+    public static ItemEntry<Item> SILICON_SEED_CRYSTAL;
 
 
 
@@ -71,6 +72,7 @@ public class CoreGregationItems {
         PLANT_FIBER = REGISTRATE.item("plant_fiber", Item::new).lang("Plant Fiber").register();
         PLANT_STRING = REGISTRATE.item("plant_string", Item::new).lang("Plant String").register();
         FLINT_SAW_HEAD = REGISTRATE.item("flint_saw_head", Item::new).lang("Flint Saw Head").register();
+        SILICON_SEED_CRYSTAL = REGISTRATE.item("silicon_seed_crystal", Item::new).lang("Silicon Seed Crystal").register();
 
         //bullet related things
         SMALL_BRASS_CASING_DISK = REGISTRATE.item("small_brass_casing_disk", Item::new).lang("Small Brass Casing Disk").register();
