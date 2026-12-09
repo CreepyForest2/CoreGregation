@@ -29,7 +29,6 @@ public class CasingProductionLine {
             .multiblock("casing_production_line", WorkableElectricMultiblockMachine::new)
             .rotationState(RotationState.NON_Y_AXIS)
             .recipeType(CoreGregationRecipeTypes.CASING_PRODUCTION_LINE_RECIPES)
-            .recipeModifiers(GTRecipeModifiers::crackerOverclock)
             .appearanceBlock(CASING_STEEL_SOLID)
             .pattern(definition -> FactoryBlockPattern.start()
                     .aisle("SSSSS", "F   F", "F   F", "F   F", "SSSSS")

@@ -27,7 +27,7 @@ public class SiliconCrucible {
             .multiblock("silicon_crucible", WorkableElectricMultiblockMachine::new)
             .rotationState(RotationState.NON_Y_AXIS)
             .recipeType(CoreGregationRecipeTypes.SILICON_CRUCIBLE_RECIPES)
-            .recipeModifiers(GTRecipeModifiers::ebfOverclock)
+            .recipeModifiers(GTRecipeModifiers::pyrolyseOvenOverclock)
             .appearanceBlock(CASING_INVAR_HEATPROOF)
             .pattern(definition -> FactoryBlockPattern.start()
                     .aisle("IIIII", "F   F", "F   F", "F   F", "IIIII")
@@ -52,6 +52,7 @@ public class SiliconCrucible {
                     GTCEu.id("block/casings/solid/machine_casing_heatproof"),
                     CoreGregation.id("block/multiblock/vacuum_freezer_overlay")))
             .tooltips(Component.translatable("coregregation.silicon_crucible.tooltip"),
+                    Component.translatable("gtceu.machine.pyrolyse_oven.tooltip.1"),
                     Component.translatable("gtceu.machine.available_recipe_map_1.tooltip", "Silicon Crucible"))
             .register();
 
