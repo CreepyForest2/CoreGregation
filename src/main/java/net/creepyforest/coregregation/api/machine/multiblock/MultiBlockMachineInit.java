@@ -1,9 +1,6 @@
 package net.creepyforest.coregregation.api.machine.multiblock;
 
-import net.creepyforest.coregregation.api.machine.multiblock.electric.CasingProductionLine;
-import net.creepyforest.coregregation.api.machine.multiblock.electric.ElectricCookingPot;
-import net.creepyforest.coregregation.api.machine.multiblock.electric.ElectricOven;
-import net.creepyforest.coregregation.api.machine.multiblock.electric.FirearmAssembler;
+import net.creepyforest.coregregation.api.machine.multiblock.electric.*;
 import net.creepyforest.coregregation.api.machine.multiblock.primitive.Bloomery;
 import net.creepyforest.coregregation.api.machine.multiblock.primitive.CookingPot;
 import net.creepyforest.coregregation.api.machine.multiblock.primitive.OvenMachine;
@@ -26,5 +23,6 @@ public class MultiBlockMachineInit {
         FirearmAssembler.init();
         ElectricOven.init();
         ElectricCookingPot.init();
+        SiliconCrucible.init();
     }
 }

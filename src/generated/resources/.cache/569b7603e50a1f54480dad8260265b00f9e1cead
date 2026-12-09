@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-08T10:45:12.9784967	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+// 1.20.1	2026-12-09T10:34:07.7509437	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
 09577893109becf7d92608d352814351e8b23ec6 assets/coregregation/blockstates/bloomery.json
 8e36a11e7d8aaceec693847f58cb01662328d581 assets/coregregation/blockstates/casing_assembling_mechanism.json
 0e3323ffcd4d3ca1b4c3f33392292f6de0570d60 assets/coregregation/blockstates/casing_production_line.json
@@ -16,6 +16,7 @@ c863593e5b35ab32da04f9e739f855b2e1578944 assets/coregregation/blockstates/lv_bra
 1b7d7670898b896b1d0342f8f97dcf6dc9f0745e assets/coregregation/blockstates/opv_brass_puncher.json
 444653592df8d21abc5e1c7011f9c55eaa1f855a assets/coregregation/blockstates/oven.json
 53226b2bb3dc2c4b4145e875b04c0738cfa29934 assets/coregregation/blockstates/porcelain_enameled_steel_casing.json
+b546aff7b519cda652c3e5c3edaa01dc631299d9 assets/coregregation/blockstates/silicon_crucible.json
 89d7e0586f4227f5fc4118d9826497b13b2dd6e2 assets/coregregation/blockstates/steam_centrifugal_unit.json
 a48c2323ca99cdb23902e85fd433b0ec81879fb2 assets/coregregation/blockstates/steam_crusher.json
 6ed7e6ce269d4de1c159a31b13c6c42724976fc0 assets/coregregation/blockstates/steam_fluid_input_hatch.json
@@ -29,10 +30,10 @@ adf92dfaf55494b592816f7f59f1e4e367c8c173 assets/coregregation/blockstates/uiv_br
 fc604d7ad7866df6aee30a7292f80486172a13cf assets/coregregation/blockstates/uv_brass_puncher.json
 1ca066133021460fcff6d80f8c8fda5c4e6ae1c6 assets/coregregation/blockstates/uxv_brass_puncher.json
 a6246a465c13763a0b55c514a71e26928323f848 assets/coregregation/blockstates/zpm_brass_puncher.json
-6f4d87cc07b15d04388d2f0464118d33c8f79d41 assets/coregregation/lang/en_ud.json
-556b3840b00aa2e8b85dbb378bb629de4cf043ae assets/coregregation/lang/en_us.json
+477c83b875aabbdc4f518b8943fe88e7cfa9a36c assets/coregregation/lang/en_ud.json
+593f73e218a16a3b4440f0b6202cc4428387dca1 assets/coregregation/lang/en_us.json
 d784cdac7d96945d55cb982913eb7ea335bc0dd7 assets/coregregation/models/block/machine/bloomery.json
-fb3f3d92be4f1bd6fd5f0346759a85d020c23776 assets/coregregation/models/block/machine/casing_production_line.json
+0a3e43d84404f453cf85df0e0c1920ab0c954bda assets/coregregation/models/block/machine/casing_production_line.json
 57942460cbbd946da33147860b92bc54407c5c1b assets/coregregation/models/block/machine/cooking_pot.json
 8df55b908377384a502d6bba365050ac924f4a2a assets/coregregation/models/block/machine/electric_cooking_pot.json
 3d544855ccaffdd236d3ca290b77e6a955d14556 assets/coregregation/models/block/machine/electric_oven.json
@@ -46,6 +47,7 @@ b763715deba8c22822aebdf73f501f589a961668 assets/coregregation/models/block/machi
 20792598658ce28d2712349946c557873a757aae assets/coregregation/models/block/machine/mv_brass_puncher.json
 a7609dd45f3bc12c0077dbd15fbc569a25ee0eca assets/coregregation/models/block/machine/opv_brass_puncher.json
 5a9ac71ae31fd60c072618a92c3f3a1197f027e7 assets/coregregation/models/block/machine/oven.json
+d0fca758abe3b0122914a394d44983f486322f9e assets/coregregation/models/block/machine/silicon_crucible.json
 9d16ac3def9a91734a4187b26117e8b5e690d872 assets/coregregation/models/block/machine/steam_centrifugal_unit.json
 a17c034255eeec2a91f775f02008268107dda919 assets/coregregation/models/block/machine/steam_crusher.json
 12271ca76807d26725d6757a8e9b8721af574347 assets/coregregation/models/block/machine/steam_fluid_input_hatch.json
@@ -105,6 +107,7 @@ cb92d6ba19af0b569f2f75a2e324f97f4ddf0fee assets/coregregation/models/item/plant_
 e72f0c43534f055ecbdf0626c62d983a14765f35 assets/coregregation/models/item/plant_string.json
 cbad63f5f4b4a640da3852ea65a5ccd63d029c1b assets/coregregation/models/item/porcelain_enameled_steel_casing.json
 c8712f48ca56c1d811df584d49104f082f1b4d99 assets/coregregation/models/item/rubber_belt.json
+6cbdbb57915dffdba85b54a9aa1da06e12eaf232 assets/coregregation/models/item/silicon_crucible.json
 eb43b58f85fdc7dc93b048db0d4fc9ba1903b2c4 assets/coregregation/models/item/small_brass_casing_disk.json
 f02c808a6c3bd45d15adfa2f26287de1e486fa6a assets/coregregation/models/item/small_copper_bullet_disk.json
 393e3dd185863053c28a2461fa876fddd89db1a0 assets/coregregation/models/item/small_steel_casing_disk.json
