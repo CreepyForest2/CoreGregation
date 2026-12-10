@@ -37,6 +37,7 @@ public class FirearmAssembler {
                     .where('S', blocks(GTBlocks.CASING_STEEL_SOLID.get())
                             .or(Predicates.abilities(PartAbility.IMPORT_ITEMS))
                             .or(Predicates.abilities(PartAbility.EXPORT_ITEMS))
+                            .or(Predicates.abilities(PartAbility.MAINTENANCE))
                             .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMaxGlobalLimited(1)))
                     .where('B', blocks(GTBlocks.CASING_STEEL_GEARBOX.get()))
                     .where('F', frames(GTMaterials.Invar))

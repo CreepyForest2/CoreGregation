@@ -24,5 +24,6 @@ public class MultiBlockMachineInit {
         ElectricOven.init();
         ElectricCookingPot.init();
         SiliconCrucible.init();
+        WaferStepper.init();
     }
 }

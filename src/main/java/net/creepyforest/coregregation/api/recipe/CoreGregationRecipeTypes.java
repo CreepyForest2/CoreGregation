@@ -75,6 +75,10 @@ public class CoreGregationRecipeTypes {
                 .setMaxIOSize(9, 2, 1, 1);
 
         SILICON_CRUCIBLE_RECIPES = GTRecipeTypes
+                .register("silicon_crucible", GTRecipeTypes.MULTIBLOCK)
+                .setMaxIOSize(6, 2, 3, 1);
+
+        WAFER_STEPPER_RECIPES = GTRecipeTypes
                 .register("wafer_stepper", GTRecipeTypes.MULTIBLOCK)
                 .setMaxIOSize(6, 2, 3, 0);
     }

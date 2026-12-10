@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-09T12:25:56.0646263	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+// 1.20.1	2026-12-10T12:30:57.8519197	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
 09577893109becf7d92608d352814351e8b23ec6 assets/coregregation/blockstates/bloomery.json
 8e36a11e7d8aaceec693847f58cb01662328d581 assets/coregregation/blockstates/casing_assembling_mechanism.json
 0e3323ffcd4d3ca1b4c3f33392292f6de0570d60 assets/coregregation/blockstates/casing_production_line.json
@@ -29,9 +29,10 @@ aab7ce391d95c3956c7b2bd384f2fd069c461e24 assets/coregregation/blockstates/steam_
 adf92dfaf55494b592816f7f59f1e4e367c8c173 assets/coregregation/blockstates/uiv_brass_puncher.json
 fc604d7ad7866df6aee30a7292f80486172a13cf assets/coregregation/blockstates/uv_brass_puncher.json
 1ca066133021460fcff6d80f8c8fda5c4e6ae1c6 assets/coregregation/blockstates/uxv_brass_puncher.json
+0cff862f8e53571181a03cf50df88725e02654dd assets/coregregation/blockstates/wafer_stepper.json
 a6246a465c13763a0b55c514a71e26928323f848 assets/coregregation/blockstates/zpm_brass_puncher.json
-7d633d2f82bebe5a22e4528a85dd350d79ba8bb4 assets/coregregation/lang/en_ud.json
-c9f468c1be74825ad97865ef34dbe5668777c5ee assets/coregregation/lang/en_us.json
+c34f5092c3adaa85843f0453e947c3fd72b1c338 assets/coregregation/lang/en_ud.json
+7ff7ebdaef46c53bf3ce8e79e8319a8481ee87b7 assets/coregregation/lang/en_us.json
 d784cdac7d96945d55cb982913eb7ea335bc0dd7 assets/coregregation/models/block/machine/bloomery.json
 0a3e43d84404f453cf85df0e0c1920ab0c954bda assets/coregregation/models/block/machine/casing_production_line.json
 57942460cbbd946da33147860b92bc54407c5c1b assets/coregregation/models/block/machine/cooking_pot.json
@@ -60,6 +61,7 @@ f348a66ac61c6eeb43b04f1cfb0de5eeb605e944 assets/coregregation/models/block/machi
 ae8d3cd360b891eccab105fa0a17d32e70838e4f assets/coregregation/models/block/machine/uiv_brass_puncher.json
 75bb04918a6ce99d353f5e8908f6fd94477f1e74 assets/coregregation/models/block/machine/uv_brass_puncher.json
 ca20c1f9a21a5ed326d282206006d8b09db28b9e assets/coregregation/models/block/machine/uxv_brass_puncher.json
+9794b67211209da142bcfbed43b566326ea55ad4 assets/coregregation/models/block/machine/wafer_stepper.json
 d99da8e43989073861abe158ac197e014a7a3939 assets/coregregation/models/block/machine/zpm_brass_puncher.json
 ae654555cdca905a5f7382585e638afa63330427 assets/coregregation/models/block/porcelain_enameled_steel_casing.json
 dde7a1010bd71a3d8c4ced0f095847c8762d5c1e assets/coregregation/models/item/big_brass_casing_disk.json
@@ -128,6 +130,7 @@ aafbe9be3b003f0eb30ddd5c25448f444b503987 assets/coregregation/models/item/unfini
 193721b53549321f231b195def5ae72ea0825f97 assets/coregregation/models/item/unfinished_lv_robot_arm.json
 8371b56ce11b343ac0e6c916ad624f2a4bed4f5a assets/coregregation/models/item/uv_brass_puncher.json
 70de168f80534c43bb1423d17f2c6aa2c045c33a assets/coregregation/models/item/uxv_brass_puncher.json
+52db2cb731ae53b188082494acfa137c5a663994 assets/coregregation/models/item/wafer_stepper.json
 32c0d5ccfbf8f48150bd62f29ac3435379da34d6 assets/coregregation/models/item/weak_mica_insulator_sheet.json
 ea60c1c026ded71b76e23baf984cd8552a0de485 assets/coregregation/models/item/zpm_brass_puncher.json
 ee42d814b50f34176d3d5ac2d5d29106c7bdea0d data/coregregation/loot_tables/blocks/casing_assembling_mechanism.json

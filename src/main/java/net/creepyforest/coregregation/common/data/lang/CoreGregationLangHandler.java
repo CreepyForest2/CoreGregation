@@ -51,6 +51,8 @@ public class CoreGregationLangHandler extends com.gregtechceu.gtceu.data.lang.La
         provider.add("coregregation.electric_oven.tooltip", "If the §eEBF§r is so good, then where's the §bElectric Oven...§r§8 nevermind");
         provider.add("coregregation.electric_cooking_pot.tooltip", "When winter comes, better have an sea of soup");
         provider.add("coregregation.silicon_crucible.tooltip", "Advanced Silicon Spinner");
+        provider.add("coregregation.wafer_stepper.tooltip", "Wafer Step-and-Repeat Camera-Based Litography Machine");
+
 
 
 
