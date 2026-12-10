@@ -75,6 +75,6 @@ public class CoreGregationRecipeTypes {
 
         SILICON_CRUCIBLE_RECIPES = GTRecipeTypes
                 .register("silicon_crucible", GTRecipeTypes.MULTIBLOCK)
-                .setMaxIOSize(4, 1, 2, 2);
+                .setMaxIOSize(6, 2, 3, 1);
     }
 }

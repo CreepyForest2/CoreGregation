@@ -108,7 +108,7 @@ public class CoreGregationMaterials {
                 .buildAndRegister();
         MonoSi = new Material.Builder(CoreGregation.id("monocrystalline_silicon"))
                 .components(GTMaterials.Silicon, 1)
-                .ingot()
+                .ingot().blast(3500)
                 .flags(MaterialFlags.GENERATE_LONG_ROD, MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
                 .color(0x525252).secondaryColor(0x303030).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
