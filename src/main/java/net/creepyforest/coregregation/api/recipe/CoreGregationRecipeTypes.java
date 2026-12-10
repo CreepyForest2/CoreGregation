@@ -27,6 +27,7 @@ public class CoreGregationRecipeTypes {
     public static GTRecipeType ELECTRIC_OVEN_RECIPES;
     public static GTRecipeType ELECTRIC_COOKING_POT_RECIPES;
     public static GTRecipeType SILICON_CRUCIBLE_RECIPES;
+    public static GTRecipeType WAFER_STEPPER_RECIPES;
 
 
 
@@ -74,7 +75,7 @@ public class CoreGregationRecipeTypes {
                 .setMaxIOSize(9, 2, 1, 1);
 
         SILICON_CRUCIBLE_RECIPES = GTRecipeTypes
-                .register("silicon_crucible", GTRecipeTypes.MULTIBLOCK)
-                .setMaxIOSize(6, 2, 3, 1);
+                .register("wafer_stepper", GTRecipeTypes.MULTIBLOCK)
+                .setMaxIOSize(6, 2, 3, 0);
     }
 }
