@@ -58,6 +58,14 @@ public class CoreGregationItems {
     public static ItemEntry<FireStarterItem> FIRE_STARTER;
     public static ItemEntry<SwordItem> FLINT_SAW;
     public static ItemEntry<Item> SILICON_SEED_CRYSTAL;
+    public static ItemEntry<Item> PHOTOMASK_CPU;
+    public static ItemEntry<Item> PHOTOMASK_ILC;
+    public static ItemEntry<Item> PHOTOMASK_LPIC;
+    public static ItemEntry<Item> PHOTOMASK_RAM;
+    public static ItemEntry<Item> PHOTOMASK_ULPIC;
+
+
+
 
 
 
@@ -73,6 +81,14 @@ public class CoreGregationItems {
         PLANT_STRING = REGISTRATE.item("plant_string", Item::new).lang("Plant String").register();
         FLINT_SAW_HEAD = REGISTRATE.item("flint_saw_head", Item::new).lang("Flint Saw Head").register();
         SILICON_SEED_CRYSTAL = REGISTRATE.item("silicon_seed_crystal", Item::new).lang("Silicon Seed Crystal").register();
+
+        //photomasks
+        PHOTOMASK_CPU = REGISTRATE.item("photomask_cpu", properties -> new Item(properties.stacksTo(1))).lang("Photomask (CPU)").register();
+        PHOTOMASK_ILC = REGISTRATE.item("photomask_ilc", properties -> new Item(properties.stacksTo(1))).lang("Photomask (ILC)").register();
+        PHOTOMASK_LPIC = REGISTRATE.item("photomask_lpic", properties -> new Item(properties.stacksTo(1))).lang("Photomask (LPIC)").register();
+        PHOTOMASK_RAM = REGISTRATE.item("photomask_ram", properties -> new Item(properties.stacksTo(1))).lang("Photomask (RAM)").register();
+        PHOTOMASK_ULPIC = REGISTRATE.item("photomask_ulpic", properties -> new Item(properties.stacksTo(1))).lang("Photomask (ULPIC)").register();
+
 
         //bullet related things
         SMALL_BRASS_CASING_DISK = REGISTRATE.item("small_brass_casing_disk", Item::new).lang("Small Brass Casing Disk").register();

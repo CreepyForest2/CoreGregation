@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-10T12:30:57.8519197	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+// 1.20.1	2026-12-12T11:59:16.3062871	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
 09577893109becf7d92608d352814351e8b23ec6 assets/coregregation/blockstates/bloomery.json
 8e36a11e7d8aaceec693847f58cb01662328d581 assets/coregregation/blockstates/casing_assembling_mechanism.json
 0e3323ffcd4d3ca1b4c3f33392292f6de0570d60 assets/coregregation/blockstates/casing_production_line.json
@@ -31,8 +31,8 @@ fc604d7ad7866df6aee30a7292f80486172a13cf assets/coregregation/blockstates/uv_bra
 1ca066133021460fcff6d80f8c8fda5c4e6ae1c6 assets/coregregation/blockstates/uxv_brass_puncher.json
 0cff862f8e53571181a03cf50df88725e02654dd assets/coregregation/blockstates/wafer_stepper.json
 a6246a465c13763a0b55c514a71e26928323f848 assets/coregregation/blockstates/zpm_brass_puncher.json
-c34f5092c3adaa85843f0453e947c3fd72b1c338 assets/coregregation/lang/en_ud.json
-7ff7ebdaef46c53bf3ce8e79e8319a8481ee87b7 assets/coregregation/lang/en_us.json
+e32a0cb39f6d83764974a8cd22178f4d64ae204a assets/coregregation/lang/en_ud.json
+914a755cf933fd2e85a4afc137e7f066fdd65676 assets/coregregation/lang/en_us.json
 d784cdac7d96945d55cb982913eb7ea335bc0dd7 assets/coregregation/models/block/machine/bloomery.json
 0a3e43d84404f453cf85df0e0c1920ab0c954bda assets/coregregation/models/block/machine/casing_production_line.json
 57942460cbbd946da33147860b92bc54407c5c1b assets/coregregation/models/block/machine/cooking_pot.json
@@ -105,6 +105,11 @@ ec9c81e4f1f98618fd0969bd2e7e5ef1c235a33c assets/coregregation/models/item/mica_i
 433f31c668a89ba2e5f7013d2fafd3557bd6d6f8 assets/coregregation/models/item/nether_portal_activator.json
 beca8b3594c8b92cc220cc2255d1278e4c48d56c assets/coregregation/models/item/opv_brass_puncher.json
 267f700cae8f0f6ceaf173ebef21866d066ec09a assets/coregregation/models/item/oven.json
+60d1ce6feacef05c45b0af61e61270986795783c assets/coregregation/models/item/photomask_cpu.json
+a6051ea3099a17cd9209c76f5ed6fee2ddabe757 assets/coregregation/models/item/photomask_ilc.json
+c2659167a9c1b3764ebe0e4b6ec718e7ab823424 assets/coregregation/models/item/photomask_lpic.json
+50fbb12e74697c29f5346a0ec22d51b941e017a3 assets/coregregation/models/item/photomask_ram.json
+43bd1a962b2c77ad7e31a604199b6718a8c9e870 assets/coregregation/models/item/photomask_ulpic.json
 cb92d6ba19af0b569f2f75a2e324f97f4ddf0fee assets/coregregation/models/item/plant_fiber.json
 e72f0c43534f055ecbdf0626c62d983a14765f35 assets/coregregation/models/item/plant_string.json
 cbad63f5f4b4a640da3852ea65a5ccd63d029c1b assets/coregregation/models/item/porcelain_enameled_steel_casing.json
