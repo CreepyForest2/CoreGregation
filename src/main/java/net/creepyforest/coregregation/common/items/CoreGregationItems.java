@@ -63,6 +63,7 @@ public class CoreGregationItems {
     public static ItemEntry<Item> PHOTOMASK_LPIC;
     public static ItemEntry<Item> PHOTOMASK_RAM;
     public static ItemEntry<Item> PHOTOMASK_ULPIC;
+    public static ItemEntry<Item> MERCURY_VAPOR_LAMP;
 
 
 
@@ -81,6 +82,8 @@ public class CoreGregationItems {
         PLANT_STRING = REGISTRATE.item("plant_string", Item::new).lang("Plant String").register();
         FLINT_SAW_HEAD = REGISTRATE.item("flint_saw_head", Item::new).lang("Flint Saw Head").register();
         SILICON_SEED_CRYSTAL = REGISTRATE.item("silicon_seed_crystal", Item::new).lang("Silicon Seed Crystal").register();
+        MERCURY_VAPOR_LAMP = REGISTRATE.item("mercury_vapor_lamp", Item::new).lang("Mercury Vapor Lamp").register();
+
 
         //photomasks
         PHOTOMASK_CPU = REGISTRATE.item("photomask_cpu", properties -> new Item(properties.stacksTo(1))).lang("Photomask (CPU)").register();
