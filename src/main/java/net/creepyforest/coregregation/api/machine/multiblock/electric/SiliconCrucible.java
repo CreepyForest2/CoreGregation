@@ -32,7 +32,7 @@ public class SiliconCrucible {
             .multiblock("silicon_crucible", WorkableElectricMultiblockMachine::new)
             .rotationState(RotationState.NON_Y_AXIS)
             .recipeType(CoreGregationRecipeTypes.SILICON_CRUCIBLE_RECIPES)
-            .recipeModifiers(GTRecipeModifiers::ebfOverclock)
+            .recipeModifiers(GTRecipeModifiers::pyrolyseOvenOverclock)
             .appearanceBlock(CASING_INVAR_HEATPROOF)
             .pattern(definition -> FactoryBlockPattern.start()
                     .aisle("IIIII", "F   F", "F   F", "F   F", "IIIII")
@@ -45,11 +45,11 @@ public class SiliconCrucible {
                     .where('#', air())
                     .where('G', blocks(GTBlocks.CASING_TEMPERED_GLASS.get()))
                     .where('I', blocks(CASING_INVAR_HEATPROOF.get())
-                            .or(Predicates.abilities(PartAbility.IMPORT_ITEMS))
-                            .or(Predicates.abilities(PartAbility.EXPORT_ITEMS))
-                            .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS))
-                            .or(Predicates.abilities(PartAbility.EXPORT_FLUIDS))
-                            .or(Predicates.abilities(PartAbility.MAINTENANCE))
+                            .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setPreviewCount(1))
+                            .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setPreviewCount(1))
+                            .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setPreviewCount(1))
+                            .or(Predicates.abilities(PartAbility.EXPORT_FLUIDS).setPreviewCount(1))
+                            .or(Predicates.abilities(PartAbility.MAINTENANCE).setPreviewCount(1))
                             .or(Predicates.abilities(PartAbility.INPUT_ENERGY)))
                     .where('g', blocks(GTBlocks.CASING_STEEL_GEARBOX.get()))
                     .where('F', frames(GTMaterials.BlackSteel))
@@ -61,19 +61,7 @@ public class SiliconCrucible {
                     CoreGregation.id("block/multiblock/vacuum_freezer_overlay")))
             .tooltips(Component.translatable("coregregation.silicon_crucible.tooltip"),
                     Component.translatable("gtceu.machine.available_recipe_map_1.tooltip", "Silicon Crucible"),
-                    Component.translatable("gtceu.machine.electric_blast_furnace.tooltip.0"),
-                    Component.translatable("gtceu.machine.electric_blast_furnace.tooltip.1"),
-                    Component.translatable("gtceu.machine.electric_blast_furnace.tooltip.2"))
-
-            //credit to tfg team
-            .additionalDisplay((controller, components) -> {
-                if (controller instanceof CoilWorkableElectricMultiblockMachine coilMachine && controller.isFormed()) {
-                    components.add(Component.translatable("gtceu.multiblock.blast_furnace.max_temperature",
-                            Component.translatable(FormattingUtil.formatNumbers(coilMachine.getCoilType().getCoilTemperature() +
-                                            100L * Math.max(0, coilMachine.getTier() - GTValues.MV)) + "K")
-                                    .setStyle(Style.EMPTY.withColor(ChatFormatting.RED))));
-                }
-            })
+                    Component.translatable("gtceu.machine.pyrolyse_oven.tooltip.1"))
             .register();
 
 
