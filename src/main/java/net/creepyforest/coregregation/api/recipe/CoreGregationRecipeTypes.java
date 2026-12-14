@@ -95,7 +95,8 @@ public class CoreGregationRecipeTypes {
 
         WAFER_STEPPER_RECIPES = GTRecipeTypes
                 .register("wafer_stepper", GTRecipeTypes.MULTIBLOCK)
-                .setMaxIOSize(6, 2, 3, 0);
+                .setMaxIOSize(6, 2, 3, 0)
+                .setSound(GTSoundEntries.ELECTROLYZER);
 
     }
 }
