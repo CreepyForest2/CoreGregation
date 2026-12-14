@@ -29,10 +29,10 @@ import static net.creepyforest.coregregation.CoreGregation.REGISTRATE;
 public class SiliconCrucible {
 
     public static final MachineDefinition SiliconCrucible = REGISTRATE
-            .multiblock("silicon_crucible", WorkableElectricMultiblockMachine::new)
+            .multiblock("silicon_crucible", CoilWorkableElectricMultiblockMachine::new)
             .rotationState(RotationState.NON_Y_AXIS)
             .recipeType(CoreGregationRecipeTypes.SILICON_CRUCIBLE_RECIPES)
-            .recipeModifiers(GTRecipeModifiers::pyrolyseOvenOverclock)
+            .recipeModifiers(GTRecipeModifiers::ebfOverclock)
             .appearanceBlock(CASING_INVAR_HEATPROOF)
             .pattern(definition -> FactoryBlockPattern.start()
                     .aisle("IIIII", "F   F", "F   F", "F   F", "IIIII")
@@ -49,7 +49,7 @@ public class SiliconCrucible {
                             .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setPreviewCount(1))
                             .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setPreviewCount(1))
                             .or(Predicates.abilities(PartAbility.EXPORT_FLUIDS).setPreviewCount(1))
-                            .or(Predicates.abilities(PartAbility.MAINTENANCE).setPreviewCount(1))
+                            .or(Predicates.abilities(PartAbility.MAINTENANCE).setPreviewCount(1).setMinGlobalLimited(1).setMaxGlobalLimited(1))
                             .or(Predicates.abilities(PartAbility.INPUT_ENERGY)))
                     .where('g', blocks(GTBlocks.CASING_STEEL_GEARBOX.get()))
                     .where('F', frames(GTMaterials.BlackSteel))
@@ -62,6 +62,14 @@ public class SiliconCrucible {
             .tooltips(Component.translatable("coregregation.silicon_crucible.tooltip"),
                     Component.translatable("gtceu.machine.available_recipe_map_1.tooltip", "Silicon Crucible"),
                     Component.translatable("gtceu.machine.pyrolyse_oven.tooltip.1"))
+            .additionalDisplay((controller, components) -> {
+                if (controller instanceof CoilWorkableElectricMultiblockMachine coilMachine && controller.isFormed()) {
+                    components.add(Component.translatable("gtceu.multiblock.blast_furnace.max_temperature",
+                            Component.translatable(FormattingUtil.formatNumbers(coilMachine.getCoilType().getCoilTemperature() +
+                                            100L * Math.max(0, coilMachine.getTier() - GTValues.MV)) + "K")
+                                    .setStyle(Style.EMPTY.withColor(ChatFormatting.RED))));
+                }
+            })
             .register();
 
 
