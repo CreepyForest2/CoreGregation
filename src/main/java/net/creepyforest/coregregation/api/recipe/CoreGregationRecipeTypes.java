@@ -92,7 +92,6 @@ public class CoreGregationRecipeTypes {
                     int temp = data.getInt("ebf_temp");
                     return LocalizationUtils.format("gtceu.recipe.temperature", FormattingUtil.formatTemperature(temp));
                 });
-
         WAFER_STEPPER_RECIPES = GTRecipeTypes
                 .register("wafer_stepper", GTRecipeTypes.MULTIBLOCK)
                 .setMaxIOSize(6, 2, 3, 0)
