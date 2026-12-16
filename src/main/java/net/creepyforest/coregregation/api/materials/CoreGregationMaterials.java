@@ -38,6 +38,18 @@ public class CoreGregationMaterials {
     public static Material MonoSi;
 
 
+    //chromium line
+    public static Material Na2CO3;
+    public static Material Na2CrO4;
+    public static Material Fe2O3;
+    public static Material Na2Cr2O7;
+    public static Material Cr2O3;
+
+    //replacing with gt materials
+    public static Material SkyStone;
+
+
+
 
 
 
@@ -151,6 +163,44 @@ public class CoreGregationMaterials {
                 .components(GTMaterials.Ammonia, 3, GTMaterials.HydrofluoricAcid, 1)
                 .dust()
                 .color(0x6E6EBF).secondaryColor(0x61617A).iconSet(MaterialIconSet.SHINY)
+                .buildAndRegister();
+
+
+
+        //chromium
+        SkyStone = new Material.Builder(CoreGregation.id("sky_stone"))
+                .dust()
+                .color(0x807E7E).secondaryColor(0x595555).iconSet(MaterialIconSet.ROUGH)
+                .buildAndRegister();
+        Na2CO3 = new Material.Builder(CoreGregation.id("sodium_carbonate"))
+                .components(GTMaterials.Sodium, 1, GTMaterials.Carbon, 1, GTMaterials.Oxygen, 3)
+                .dust()
+                .color(0xA4E1ED).secondaryColor(0x62949E).iconSet(MaterialIconSet.DULL)
+                .buildAndRegister();
+        Na2CrO4 = new Material.Builder(CoreGregation.id("sodium_chromate"))
+                .components(GTMaterials.Sodium, 1, GTMaterials.Chromium, 1, GTMaterials.Oxygen, 4)
+                .dust()
+                .color(0xEDD728).secondaryColor(0xB5A524).iconSet(MaterialIconSet.DULL)
+                .buildAndRegister();
+        Na2CrO4 = new Material.Builder(CoreGregation.id("sodium_chromate"))
+                .components(GTMaterials.Sodium, 1, GTMaterials.Chromium, 1, GTMaterials.Oxygen, 4)
+                .dust()
+                .color(0xEDD728).secondaryColor(0xB5A524).iconSet(MaterialIconSet.DULL)
+                .buildAndRegister();
+        Fe2O3 = new Material.Builder(CoreGregation.id("iron_trioxide"))
+                .components(GTMaterials.Iron, 2, GTMaterials.Oxygen, 3)
+                .dust()
+                .color(0xD13B15).secondaryColor(0x912911).iconSet(MaterialIconSet.DULL)
+                .buildAndRegister();
+        Na2Cr2O7 = new Material.Builder(CoreGregation.id("sodium_dichromate"))
+                .components(GTMaterials.Sodium, 2, GTMaterials.Chromium, 2, GTMaterials.Oxygen, 7)
+                .dust()
+                .color(0xE87B2E).secondaryColor(0xB56128).iconSet(MaterialIconSet.DULL)
+                .buildAndRegister();
+        Cr2O3 = new Material.Builder(CoreGregation.id("chromium_trioxide"))
+                .components(GTMaterials.Chromium, 2, GTMaterials.Oxygen, 3)
+                .dust()
+                .color(0x2D13AD).secondaryColor(0x780DBA).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
 
 
