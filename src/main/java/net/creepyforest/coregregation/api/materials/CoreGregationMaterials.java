@@ -156,7 +156,7 @@ public class CoreGregationMaterials {
         MnF2 = new Material.Builder(CoreGregation.id("manganese_ii_fluoride"))
                 .components(GTMaterials.Manganese, 1, GTMaterials.Fluorine, 2)
                 .dust()
-                .langValue("Manganese II Fluoride   ")
+                .langValue("Manganese II Fluoride")
                 .color(0xE6B5E3).secondaryColor(0x856785).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
         Ta2O5H2O5 = new Material.Builder(CoreGregation.id("hydrated_tantalum_pentoxide"))
