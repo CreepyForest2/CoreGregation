@@ -182,12 +182,7 @@ public class CoreGregationMaterials {
                 .dust()
                 .color(0xEDD728).secondaryColor(0xB5A524).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
-        Na2CrO4 = new Material.Builder(CoreGregation.id("sodium_chromate"))
-                .components(GTMaterials.Sodium, 1, GTMaterials.Chromium, 1, GTMaterials.Oxygen, 4)
-                .dust()
-                .color(0xEDD728).secondaryColor(0xB5A524).iconSet(MaterialIconSet.DULL)
-                .buildAndRegister();
-        Fe2O3 = new Material.Builder(CoreGregation.id("iron_trioxide"))
+        Fe2O3 = new Material.Builder(CoreGregation.id("iron_ii_trioxide"))
                 .components(GTMaterials.Iron, 2, GTMaterials.Oxygen, 3)
                 .dust()
                 .color(0xD13B15).secondaryColor(0x912911).iconSet(MaterialIconSet.DULL)
@@ -197,7 +192,7 @@ public class CoreGregationMaterials {
                 .dust()
                 .color(0xE87B2E).secondaryColor(0xB56128).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
-        Cr2O3 = new Material.Builder(CoreGregation.id("chromium_trioxide"))
+        Cr2O3 = new Material.Builder(CoreGregation.id("chromium_ii_trioxide"))
                 .components(GTMaterials.Chromium, 2, GTMaterials.Oxygen, 3)
                 .dust()
                 .color(0x2D13AD).secondaryColor(0x780DBA).iconSet(MaterialIconSet.DULL)
