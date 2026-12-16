@@ -61,7 +61,9 @@ public class SiliconCrucible {
                     CoreGregation.id("block/multiblock/vacuum_freezer_overlay")))
             .tooltips(Component.translatable("coregregation.silicon_crucible.tooltip"),
                     Component.translatable("gtceu.machine.available_recipe_map_1.tooltip", "Silicon Crucible"),
-                    Component.translatable("gtceu.machine.pyrolyse_oven.tooltip.1"))
+                    Component.translatable("gtceu.machine.electric_blast_furnace.tooltip.0"),
+                    Component.translatable("gtceu.machine.electric_blast_furnace.tooltip.1"),
+                    Component.translatable("gtceu.machine.electric_blast_furnace.tooltip.2"))
             .additionalDisplay((controller, components) -> {
                 if (controller instanceof CoilWorkableElectricMultiblockMachine coilMachine && controller.isFormed()) {
                     components.add(Component.translatable("gtceu.multiblock.blast_furnace.max_temperature",
