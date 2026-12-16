@@ -186,6 +186,7 @@ public class CoreGregationMaterials {
                 .components(GTMaterials.Iron, 2, GTMaterials.Oxygen, 3)
                 .dust()
                 .color(0xD13B15).secondaryColor(0x912911).iconSet(MaterialIconSet.DULL)
+                .langValue("Iron II Trioxide")
                 .buildAndRegister();
         Na2Cr2O7 = new Material.Builder(CoreGregation.id("sodium_dichromate"))
                 .components(GTMaterials.Sodium, 2, GTMaterials.Chromium, 2, GTMaterials.Oxygen, 7)
@@ -196,6 +197,7 @@ public class CoreGregationMaterials {
                 .components(GTMaterials.Chromium, 2, GTMaterials.Oxygen, 3)
                 .dust()
                 .color(0x2D13AD).secondaryColor(0x780DBA).iconSet(MaterialIconSet.DULL)
+                .langValue("Chromium II Trioxide")
                 .buildAndRegister();
 
 
