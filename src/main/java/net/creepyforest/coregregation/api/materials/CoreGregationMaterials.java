@@ -153,9 +153,10 @@ public class CoreGregationMaterials {
                 .liquid(new FluidBuilder().attribute(FluidAttributes.ACID))
                 .color(0x1A458F).secondaryColor(0x0F2752).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
-        MnF2 = new Material.Builder(CoreGregation.id("manganese_difluoride"))
+        MnF2 = new Material.Builder(CoreGregation.id("manganese_ii_fluoride"))
                 .components(GTMaterials.Manganese, 1, GTMaterials.Fluorine, 2)
                 .dust()
+                .langValue("Manganese II Fluoride   ")
                 .color(0xE6B5E3).secondaryColor(0x856785).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
         Ta2O5H2O5 = new Material.Builder(CoreGregation.id("hydrated_tantalum_pentoxide"))
@@ -181,11 +182,11 @@ public class CoreGregationMaterials {
                 .dust()
                 .color(0xEDD728).secondaryColor(0xB5A524).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
-        Fe2O3 = new Material.Builder(CoreGregation.id("iron_ii_trioxide"))
+        Fe2O3 = new Material.Builder(CoreGregation.id("iron_ii_oxide"))
                 .components(GTMaterials.Iron, 2, GTMaterials.Oxygen, 3)
                 .dust()
                 .color(0xD13B15).secondaryColor(0x912911).iconSet(MaterialIconSet.DULL)
-                .langValue("Iron II Trioxide")
+                .langValue("Iron II Oxide")
                 .buildAndRegister();
         Na2Cr2O7 = new Material.Builder(CoreGregation.id("sodium_dichromate"))
                 .components(GTMaterials.Sodium, 2, GTMaterials.Chromium, 2, GTMaterials.Oxygen, 7)
@@ -197,15 +198,15 @@ public class CoreGregationMaterials {
                 .dust()
                 .color(0xF2D3A2).secondaryColor(0xC2A67E).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
-        Cr2O3 = new Material.Builder(CoreGregation.id("chromium_ii_trioxide"))
+        Cr2O3 = new Material.Builder(CoreGregation.id("chromium_ii_oxide"))
                 .components(GTMaterials.Chromium, 2, GTMaterials.Oxygen, 3)
                 .dust()
-                .color(0x2D13AD).secondaryColor(0x780DBA).iconSet(MaterialIconSet.DULL)
-                .langValue("Chromium II Trioxide")
+                .color(0x7D55ED).secondaryColor(0x5C40AD).iconSet(MaterialIconSet.DULL)
+                .langValue("Chromium II Oxide")
                 .buildAndRegister();
 
         //radnom
-        Alumina = new Material.Builder(CoreGregation.id("alumina"))
+        Alumina = new Material.Builder(CoreGregation.id("aluminium_oxide"))
                 .components(GTMaterials.Aluminium, 2, GTMaterials.Oxygen, 3)
                 .dust()
                 .color(0xB5E3EB).secondaryColor(0x97BEC4A).iconSet(MaterialIconSet.DULL)
