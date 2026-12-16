@@ -44,9 +44,13 @@ public class CoreGregationMaterials {
     public static Material Fe2O3;
     public static Material Na2Cr2O7;
     public static Material Cr2O3;
+    public static Material NaSO4;
 
     //replacing with gt materials
     public static Material SkyStone;
+
+    //various stuff
+    public static Material Alumina;
 
 
 
@@ -172,11 +176,6 @@ public class CoreGregationMaterials {
                 .dust()
                 .color(0x807E7E).secondaryColor(0x595555).iconSet(MaterialIconSet.ROUGH)
                 .buildAndRegister();
-        Na2CO3 = new Material.Builder(CoreGregation.id("sodium_carbonate"))
-                .components(GTMaterials.Sodium, 1, GTMaterials.Carbon, 1, GTMaterials.Oxygen, 3)
-                .dust()
-                .color(0xA4E1ED).secondaryColor(0x62949E).iconSet(MaterialIconSet.DULL)
-                .buildAndRegister();
         Na2CrO4 = new Material.Builder(CoreGregation.id("sodium_chromate"))
                 .components(GTMaterials.Sodium, 1, GTMaterials.Chromium, 1, GTMaterials.Oxygen, 4)
                 .dust()
@@ -193,6 +192,11 @@ public class CoreGregationMaterials {
                 .dust()
                 .color(0xE87B2E).secondaryColor(0xB56128).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
+        NaSO4 = new Material.Builder(CoreGregation.id("sodium_sulfate"))
+                .components(GTMaterials.Sodium, 1, GTMaterials.Sulfur, 1, GTMaterials.Oxygen, 4)
+                .dust()
+                .color(0xF2D3A2).secondaryColor(0xC2A67E).iconSet(MaterialIconSet.DULL)
+                .buildAndRegister();
         Cr2O3 = new Material.Builder(CoreGregation.id("chromium_ii_trioxide"))
                 .components(GTMaterials.Chromium, 2, GTMaterials.Oxygen, 3)
                 .dust()
@@ -200,7 +204,12 @@ public class CoreGregationMaterials {
                 .langValue("Chromium II Trioxide")
                 .buildAndRegister();
 
-
+        //radnom
+        Alumina = new Material.Builder(CoreGregation.id("alumina"))
+                .components(GTMaterials.Aluminium, 2, GTMaterials.Oxygen, 3)
+                .dust()
+                .color(0xB5E3EB).secondaryColor(0x97BEC4A).iconSet(MaterialIconSet.DULL)
+                .buildAndRegister();
 
         //adauga silicon steel in ev ebf kanthal
 
