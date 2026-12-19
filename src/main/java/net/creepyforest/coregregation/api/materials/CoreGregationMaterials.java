@@ -134,7 +134,7 @@ public class CoreGregationMaterials {
                 .color(0xCCD3FF).secondaryColor(0xAEB8D6).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
         SiCl4 = new Material.Builder(CoreGregation.id("silicon_tetrachloride"))
-                .components(GTMaterials.Hydrogen, 1, GTMaterials.Silicon, 1, GTMaterials.Chlorine, 3)
+                .components(GTMaterials.Silicon, 1, GTMaterials.Chlorine, 4)
                 .liquid()
                 .color(0xDFF2C2).secondaryColor(0xCBD9AD).iconSet(MaterialIconSet.SHINY)
                 .buildAndRegister();
