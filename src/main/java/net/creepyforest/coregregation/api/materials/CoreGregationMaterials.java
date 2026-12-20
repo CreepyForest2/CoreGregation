@@ -173,10 +173,6 @@ public class CoreGregationMaterials {
 
 
         //chromium
-        SkyStone = new Material.Builder(CoreGregation.id("sky_stone"))
-                .dust()
-                .color(0x807E7E).secondaryColor(0x595555).iconSet(MaterialIconSet.ROUGH)
-                .buildAndRegister();
         Na2CrO4 = new Material.Builder(CoreGregation.id("sodium_chromate"))
                 .components(GTMaterials.Sodium, 1, GTMaterials.Chromium, 1, GTMaterials.Oxygen, 4)
                 .dust()
@@ -210,6 +206,11 @@ public class CoreGregationMaterials {
                 .components(GTMaterials.Aluminium, 2, GTMaterials.Oxygen, 3)
                 .dust()
                 .color(0xB5E3EB).secondaryColor(0x97BEC4A).iconSet(MaterialIconSet.DULL)
+                .buildAndRegister();
+
+        SkyStone = new Material.Builder(CoreGregation.id("sky_stone"))
+                .dust()
+                .color(0x4A4848).secondaryColor(0x363434).iconSet(MaterialIconSet.ROUGH)
                 .buildAndRegister();
 
         //adauga silicon steel in ev ebf kanthal
