@@ -36,6 +36,9 @@ public class CoreGregationLangHandler extends com.gregtechceu.gtceu.data.lang.La
 
     public static void Tooltips(RegistrateLangProvider provider) {
 
+        //primitive
+        provider.add("coregregation.cooking_pot.tooltip", "Multiblock controller based off the Cooking Pot block from the Farmer's delight mod.");
+
         //steam
         provider.add("coregregation.large_steam_forge_hammer.tooltip", "Forging your plates 8 at a time, with §eSteam");
         provider.add("coregregation.large_steam_centrifugal_unit.tooltip", "Making things spin really fast with the power of §eSteam");

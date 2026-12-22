@@ -18,6 +18,7 @@ import com.lowdragmc.lowdraglib.gui.texture.ProgressTexture;
 import com.lowdragmc.lowdraglib.gui.widget.LabelWidget;
 import com.lowdragmc.lowdraglib.gui.widget.ProgressWidget;
 import net.creepyforest.coregregation.api.recipe.CoreGregationRecipeTypes;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.block.Block;
 import vectorwing.farmersdelight.common.registry.ModBlocks;
@@ -34,10 +35,11 @@ public class CookingPot extends PrimitiveWorkableMachine implements IUIMachine {
             .shape(Block.box(2, 0, 2, 14, 10, 14))
             .addOutputLimit(ItemRecipeCapability.CAP, 1)
             .pattern(definition -> FactoryBlockPattern.start()
-                    .aisle("c", "C")
+                    .aisle("S", "C")
                     .where('C', Predicates.controller(blocks(definition.getBlock())))
-                    .where('c', blocks(ModBlocks.STOVE.get()))
+                    .where('S', blocks(ModBlocks.STOVE.get()))
                     .build())
+            .tooltips(Component.translatable("coregregation.cooking_pot.tooltip"))
             .register();
     public CookingPot(IMachineBlockEntity info) {
         super(info);

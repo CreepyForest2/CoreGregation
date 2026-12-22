@@ -15,7 +15,6 @@
     import net.creepyforest.coregregation.api.machine.part.CoreGregationPartAbility;
     import net.creepyforest.coregregation.api.materials.ores.CoreGregationOres;
     import net.creepyforest.coregregation.api.recipe.RecipeTypeModification;
-    import net.creepyforest.coregregation.client.ScreenEvents;
     import net.creepyforest.coregregation.common.CoreGregationCreativeModeTabs;
     import net.creepyforest.coregregation.common.MissingMappings;
     import net.creepyforest.coregregation.common.blocks.CoreGregationBlocks;
@@ -28,7 +27,6 @@
     import net.creepyforest.coregregation.common.events.*;
     import net.creepyforest.coregregation.common.items.CoreGregationItems;
     import net.creepyforest.coregregation.api.recipe.CoreGregationRecipeTypes;
-    import net.creepyforest.coregregation.common.world_preset.TerrainConfigLogic;
     import net.creepyforest.coregregation.loot.CoreGregationLootModifiers;
     import net.creepyforest.coregregation.sounds.CoreGregationSounds;
     import net.minecraft.resources.ResourceLocation;
@@ -72,7 +70,6 @@
 
             CoreGregationCreativeModeTabs.register(modEventBus);
 
-            TerrainConfigLogic.loadState();
 
 
             REGISTRATE.registerEventListeners(modEventBus);
@@ -87,7 +84,6 @@
             MinecraftForge.EVENT_BUS.register(BlockBreakingEvent.class);
             MinecraftForge.EVENT_BUS.register(KnifeInstaMineBlockBreakingEvent.class);
             MinecraftForge.EVENT_BUS.register(CampfireCreationEvent.class);
-            MinecraftForge.EVENT_BUS.register(ScreenEvents.class);
             MinecraftForge.EVENT_BUS.register(MissingMappings.class);
             Datagen.init();
 
