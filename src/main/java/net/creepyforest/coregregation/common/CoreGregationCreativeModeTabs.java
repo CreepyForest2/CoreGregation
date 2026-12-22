@@ -1,7 +1,12 @@
 package net.creepyforest.coregregation.common;
 
-import com.tterrag.registrate.util.entry.RegistryEntry;
+
 import net.creepyforest.coregregation.CoreGregation;
+import net.creepyforest.coregregation.api.machine.multiblock.electric.*;
+import net.creepyforest.coregregation.api.machine.multiblock.primitive.Bloomery;
+import net.creepyforest.coregregation.api.machine.multiblock.primitive.CookingPot;
+import net.creepyforest.coregregation.api.machine.multiblock.primitive.OvenMachine;
+import net.creepyforest.coregregation.api.machine.multiblock.steam.*;
 import net.creepyforest.coregregation.common.blocks.CoreGregationBlocks;
 import net.creepyforest.coregregation.common.items.CoreGregationItems;
 import net.minecraft.core.registries.Registries;
@@ -13,34 +18,6 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 
 public class CoreGregationCreativeModeTabs {
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CoreGregation.MOD_ID);
@@ -55,7 +32,6 @@ public class CoreGregationCreativeModeTabs {
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(CoreGregationItems.NETHER_PORTAL_ACTIVATOR_ITEM.get());
                         output.accept(CoreGregationItems.METALLURGICAL_SILICON.get());
-                        output.accept(CoreGregationItems.CONTAMINATED_SILICON_BOULE.get());
                         output.accept(CoreGregationItems.FLINT_SHARD.get());
                         output.accept(CoreGregationItems.PLANT_FIBER.get());
                         output.accept(CoreGregationItems.PLANT_STRING.get());
@@ -76,6 +52,25 @@ public class CoreGregationCreativeModeTabs {
                         output.accept(CoreGregationItems.WEAK_MICA_INSULATOR_SHEET.get());
                         output.accept(CoreGregationItems.MICA_INSULATOR_SHEET.get());
                         output.accept(CoreGregationItems.MICA_INSULATOR_FOIL.get());
+                        output.accept(CoreGregationItems.SILICON_SEED_CRYSTAL.get());
+                        output.accept(CoreGregationItems.PHOTOMASK_CPU.get());
+                        output.accept(CoreGregationItems.PHOTOMASK_ILC.get());
+                        output.accept(CoreGregationItems.PHOTOMASK_LPIC.get());
+                        output.accept(CoreGregationItems.PHOTOMASK_RAM.get());
+                        output.accept(CoreGregationItems.PHOTOMASK_SOC.get());
+                        output.accept(CoreGregationItems.PHOTOMASK_ULPIC.get());
+                        output.accept(CoreGregationItems.COMPRESSED_SEARED_BRICK.get());
+                        output.accept(CoreGregationItems.FRESH_WATER.get());
+                        output.accept(CoreGregationItems.DOUBLE_ANDESITE_ALLOY_SHEET.get());
+                        output.accept(CoreGregationItems.STONE_BRICK.get());
+                        output.accept(CoreGregationItems.COMPRESSED_SCORCHED_BRICK.get());
+                        output.accept(CoreGregationItems.SOUR_CREAM_BOWL.get());
+                        output.accept(CoreGregationItems.CORN_FLOUR.get());
+
+// Quest items
+                        output.accept(CoreGregationItems.DISCORD.get());
+                        output.accept(CoreGregationItems.GITHUB.get());
+                        output.accept(CoreGregationItems.TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE.get());
                     })
                     .build());
     public static final RegistryObject<CreativeModeTab> COREGREGATION_TOOLS_TAB = CREATIVE_MODE_TABS.register("coregregation_tools_tab",
@@ -98,6 +93,29 @@ public class CoreGregationCreativeModeTabs {
                     .title(Component.translatable("creativetab.coregregation_blocks_tab"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(CoreGregationBlocks.CASING_ASSEMBLING_MECHANISM.get());
+                    })
+                    .build());
+    public static final RegistryObject<CreativeModeTab> COREGREGATION_MACHINES_TAB = CREATIVE_MODE_TABS.register("coregregation_machines_tab",
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(SiliconCrucible.SiliconCrucible.getBlock()))
+                    .title(Component.translatable("creativetab.coregregation_blocks_tab"))
+                    .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(Bloomery.BLOOMERY.getBlock());
+                        output.accept(CookingPot.COOKING_POT.getBlock());
+                        output.accept(OvenMachine.OVEN.getBlock());
+                        output.accept(SteamSucker.SteamSucker.getBlock());
+                        output.accept(SteamFoundry.SteamFoundry.getBlock());
+                        output.accept(SteamCrusher.SteamCrusher.getBlock());
+                        output.accept(LargeSteamForgeHammer.LargeSteamForgeHammer.getBlock());
+                        output.accept(SteamOreWashingPlant.SteamOreWashingPlant.getBlock());
+                        output.accept(SteamMixingVessel.SteamMixingVessel.getBlock());
+                        output.accept(SteamCentrifugalUnit.SteamCentrifugalUnit.getBlock());
+                        output.accept(ElectricOven.ElectricOven.getBlock());
+                        output.accept(ElectricCookingPot.ElectricCookingPot.getBlock());
+                        output.accept(CasingProductionLine.CasingProductionLine.getBlock());
+                        output.accept(FirearmAssembler.FirearmAssembler.getBlock());
+                        output.accept(SiliconCrucible.SiliconCrucible.getBlock());
+                        output.accept(WaferStepper.WaferStepper.getBlock());
+
                     })
                     .build());
 

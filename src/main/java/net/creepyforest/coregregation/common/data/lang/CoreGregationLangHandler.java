@@ -74,5 +74,6 @@ public class CoreGregationLangHandler extends com.gregtechceu.gtceu.data.lang.La
         replace(provider, "creativetab.coregregation_items_tab", "CoreGregation Items");
         replace(provider, "creativetab.coregregation_tools_tab", "CoreGregation Tools");
         replace(provider, "creativetab.coregregation_blocks_tab", "CoreGregation Blocks");
+        replace(provider, "creativetab.coregregation_machines_tab", "CoreGregation Machines");
     }
 }

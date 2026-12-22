@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "coregregation:item/contaminated_silicon_boule"
+    "layer0": "coregregation:item/compressed_scorched_brick"
   }
 }

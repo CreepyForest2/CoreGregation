@@ -44,6 +44,19 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("kubejs:flint_sword"))) mapping.remap(CoreGregationItems.FLINT_SWORD.get());
         if (mapping.getKey().equals(new ResourceLocation("kubejs:flint_saw_head"))) mapping.remap(CoreGregationItems.FLINT_SAW_HEAD.get());
         if (mapping.getKey().equals(new ResourceLocation("kubejs:flint_saw"))) mapping.remap(CoreGregationItems.FLINT_SAW.get());
+
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:compressed_seared_brick"))) mapping.remap(CoreGregationItems.COMPRESSED_SEARED_BRICK.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:fresh_water"))) mapping.remap(CoreGregationItems.FRESH_WATER.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:double_andesite_alloy_sheet"))) mapping.remap(CoreGregationItems.DOUBLE_ANDESITE_ALLOY_SHEET.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:stone_brick"))) mapping.remap(CoreGregationItems.STONE_BRICK.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:compressed_scorched_brick"))) mapping.remap(CoreGregationItems.COMPRESSED_SCORCHED_BRICK.get());;
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:sour_cream_bowl"))) mapping.remap(CoreGregationItems.SOUR_CREAM_BOWL.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:corn_flour"))) mapping.remap(CoreGregationItems.CORN_FLOUR.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:discord"))) mapping.remap(CoreGregationItems.DISCORD.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:github"))) mapping.remap(CoreGregationItems.GITHUB.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:2x_wrought_iron_demonstration_image"))) mapping.remap(CoreGregationItems.TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE.get());
+
+
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_pickaxe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.PICKAXE).get().asItem());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_axe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.AXE).get().asItem());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_shovel"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.SHOVEL).get().asItem());

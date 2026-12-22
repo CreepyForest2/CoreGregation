@@ -6,6 +6,7 @@ import net.creepyforest.coregregation.CoreGregation;
 import net.creepyforest.coregregation.common.CoreGregationCreativeModeTabs;
 import net.creepyforest.coregregation.common.items.special.FireStarterItem;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
@@ -22,7 +23,6 @@ public class CoreGregationItems {
 
     public static ItemEntry<Item> NETHER_PORTAL_ACTIVATOR_ITEM;
     public static ItemEntry<Item> METALLURGICAL_SILICON;
-    public static ItemEntry<Item> CONTAMINATED_SILICON_BOULE;
     public static ItemEntry<Item> FLINT_SHARD;
     public static ItemEntry<Item> PLANT_FIBER;
     public static ItemEntry<Item> PLANT_STRING;
@@ -65,6 +65,21 @@ public class CoreGregationItems {
     public static ItemEntry<Item> PHOTOMASK_ULPIC;
     public static ItemEntry<Item> PHOTOMASK_SOC;
 
+    //port from kubejs
+    public static ItemEntry<Item> COMPRESSED_SEARED_BRICK;
+    public static ItemEntry<Item> FRESH_WATER;
+    public static ItemEntry<Item> DOUBLE_ANDESITE_ALLOY_SHEET;
+    public static ItemEntry<Item> STONE_BRICK;
+    public static ItemEntry<Item> COMPRESSED_SCORCHED_BRICK;
+    public static ItemEntry<Item> SOUR_CREAM_BOWL;
+    public static ItemEntry<Item> CORN_FLOUR;
+    public static  ItemEntry<Item> DISCORD;
+    public static ItemEntry<Item> GITHUB;
+    public static ItemEntry<Item> TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE;
+
+
+
+
 
 
 
@@ -75,7 +90,6 @@ public class CoreGregationItems {
 
     static {
         NETHER_PORTAL_ACTIVATOR_ITEM = REGISTRATE.item("nether_portal_activator", Item::new).lang("Nether Portal Activator").register();
-        CONTAMINATED_SILICON_BOULE = REGISTRATE.item("contaminated_silicon_boule", Item::new).lang("Contaminated Silicon Boule").register();
         METALLURGICAL_SILICON = REGISTRATE.item("metallurgical_silicon", Item::new).lang("Metallurgical Silicon").register();
         FLINT_SHARD = REGISTRATE.item("flint_shard", Item::new).lang("Flint Shard").register();
         PLANT_FIBER = REGISTRATE.item("plant_fiber", Item::new).lang("Plant Fiber").register();
@@ -90,6 +104,19 @@ public class CoreGregationItems {
         PHOTOMASK_RAM = REGISTRATE.item("photomask_ram", properties -> new Item(properties.stacksTo(1))).lang("Photomask (RAM)").register();
         PHOTOMASK_ULPIC = REGISTRATE.item("photomask_ulpic", properties -> new Item(properties.stacksTo(1))).lang("Photomask (ULPIC)").register();
         PHOTOMASK_SOC = REGISTRATE.item("photomask_soc", Item::new).lang("Photomask (SoC)").register();
+
+
+        //kubejs
+        COMPRESSED_SEARED_BRICK = REGISTRATE.item("compressed_seared_brick", Item::new).lang("Compressed Seared Brick").register();
+        FRESH_WATER = REGISTRATE.item("fresh_water", Item::new).lang("Fresh Water").register();
+        DOUBLE_ANDESITE_ALLOY_SHEET = REGISTRATE.item("double_andesite_alloy_sheet", Item::new).lang("Double Andesite Alloy Sheet").register();
+        STONE_BRICK = REGISTRATE.item("stone_brick", Item::new).lang("Stone Brick").register();
+        COMPRESSED_SCORCHED_BRICK = REGISTRATE.item("compressed_scorched_brick", Item::new).lang("Compressed Scorched Brick").register();
+        SOUR_CREAM_BOWL = REGISTRATE.item("sour_cream_bowl", Item::new).lang("Sour Cream Bowl").register();
+        CORN_FLOUR = REGISTRATE.item("corn_flour", Item::new).lang("Corn Flour").register();
+        DISCORD = REGISTRATE.item("discord", Item::new).lang("Discord").register();
+        GITHUB = REGISTRATE.item("github", Item::new).lang("GitHub").register();
+        TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE = REGISTRATE.item("2x_wrought_iron_demonstration_image", Item::new).lang("2x Wrought Iron Demonstration Image").register();
 
 
         //bullet related things
