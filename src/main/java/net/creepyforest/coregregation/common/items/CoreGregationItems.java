@@ -77,6 +77,9 @@ public class CoreGregationItems {
     public static ItemEntry<Item> GITHUB;
     public static ItemEntry<Item> CHISEL_WITH_MORTAR;
     public static ItemEntry<Item> TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE;
+    public static final ItemEntry<Item> DOUBLE_DIAMOND_PLATE;
+    public static final ItemEntry<Item> DOUBLE_EMERALD_PLATE;
+    public static final ItemEntry<Item> MUD_BRICK;
 
 
 
@@ -116,6 +119,12 @@ public class CoreGregationItems {
         SOUR_CREAM_BOWL = REGISTRATE.item("sour_cream_bowl", Item::new).lang("Sour Cream Bowl").register();
         CORN_FLOUR = REGISTRATE.item("corn_flour", Item::new).lang("Corn Flour").register();
         CHISEL_WITH_MORTAR = REGISTRATE.item("chisel_with_mortar", properties -> new Item(properties.stacksTo(1))).lang("Chisel With Mortar").register();
+        DOUBLE_DIAMOND_PLATE = REGISTRATE.item("double_diamond_plate", Item::new).lang("Double Diamond Plate").register();
+        DOUBLE_EMERALD_PLATE = REGISTRATE.item("double_emerald_plate", Item::new).lang("Double Emerald Plate").register();
+        MUD_BRICK = REGISTRATE.item("mud_brick", Item::new).lang("Mud Brick").register();
+
+
+
 
         DISCORD = REGISTRATE.item("discord", Item::new).lang("Discord").register();
         GITHUB = REGISTRATE.item("github", Item::new).lang("GitHub").register();

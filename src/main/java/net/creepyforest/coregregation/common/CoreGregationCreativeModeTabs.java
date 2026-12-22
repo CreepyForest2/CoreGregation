@@ -66,6 +66,9 @@ public class CoreGregationCreativeModeTabs {
                         output.accept(CoreGregationItems.COMPRESSED_SCORCHED_BRICK.get());
                         output.accept(CoreGregationItems.SOUR_CREAM_BOWL.get());
                         output.accept(CoreGregationItems.CORN_FLOUR.get());
+                        output.accept(CoreGregationItems.DOUBLE_DIAMOND_PLATE.get());
+                        output.accept(CoreGregationItems.DOUBLE_EMERALD_PLATE.get());
+                        output.accept(CoreGregationItems.MUD_BRICK.get());
                     })
                     .build());
     public static final RegistryObject<CreativeModeTab> COREGREGATION_TOOLS_TAB = CREATIVE_MODE_TABS.register("coregregation_tools_tab",

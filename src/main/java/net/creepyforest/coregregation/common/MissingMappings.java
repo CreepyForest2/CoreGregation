@@ -55,7 +55,9 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("kubejs:discord"))) mapping.remap(CoreGregationItems.DISCORD.get());
         if (mapping.getKey().equals(new ResourceLocation("kubejs:github"))) mapping.remap(CoreGregationItems.GITHUB.get());
         if (mapping.getKey().equals(new ResourceLocation("kubejs:2x_wrought_iron_demonstration_image"))) mapping.remap(CoreGregationItems.TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE.get());
-
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:double_diamond_plate"))) mapping.remap(CoreGregationItems.DOUBLE_DIAMOND_PLATE.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:double_emerald_plate"))) mapping.remap(CoreGregationItems.DOUBLE_EMERALD_PLATE.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:mud_brick"))) mapping.remap(CoreGregationItems.MUD_BRICK.get());
 
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_pickaxe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.PICKAXE).get().asItem());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_axe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.AXE).get().asItem());
