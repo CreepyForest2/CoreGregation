@@ -203,11 +203,11 @@ public class CoreGregationMaterials {
                 .dust()
                 .color(0xF2D3A2).secondaryColor(0xC2A67E).iconSet(MaterialIconSet.DULL)
                 .buildAndRegister();
-        Cr2O3 = new Material.Builder(CoreGregation.id("chromium_ii_oxide"))
+        Cr2O3 = new Material.Builder(CoreGregation.id("chromium_iii_oxide"))
                 .components(GTMaterials.Chromium, 2, GTMaterials.Oxygen, 3)
                 .dust()
                 .color(0x7D55ED).secondaryColor(0x5C40AD).iconSet(MaterialIconSet.DULL)
-                .langValue("Chromium II Oxide")
+                .langValue("Chromium III Oxide")
                 .buildAndRegister();
 
         //radnom
