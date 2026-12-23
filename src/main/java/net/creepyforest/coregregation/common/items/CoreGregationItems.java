@@ -1,11 +1,15 @@
 package net.creepyforest.coregregation.common.items;
 
+import com.gregtechceu.gtceu.api.item.ComponentItem;
+import com.gregtechceu.gtceu.api.item.component.FoodStats;
+import com.gregtechceu.gtceu.common.data.GTItems;
 import com.tterrag.registrate.util.entry.ItemEntry;
 import com.tterrag.registrate.util.nullness.NonNullBiConsumer;
 import net.creepyforest.coregregation.CoreGregation;
 import net.creepyforest.coregregation.common.CoreGregationCreativeModeTabs;
 import net.creepyforest.coregregation.common.items.special.FireStarterItem;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.world.food.FoodData;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -80,9 +84,14 @@ public class CoreGregationItems {
     public static final ItemEntry<Item> DOUBLE_DIAMOND_PLATE;
     public static final ItemEntry<Item> DOUBLE_EMERALD_PLATE;
     public static final ItemEntry<Item> MUD_BRICK;
+    public static final ItemEntry<Item> UNFINISHED_BASIC_ELECTRONIC_CIRCUIT;
 
-
-
+    public static final ItemEntry<Item> SLICE_OF_BREAD;
+    public static final ItemEntry<Item> TOAST;
+    public static final ItemEntry<Item> CUT_BREAD;
+    public static final ItemEntry<Item> BUN;
+    public static final ItemEntry<Item> PIECE_OF_CHOCOLATE;
+    public static final ItemEntry<Item> UNFINISHED_CAKE;
 
 
 
@@ -122,7 +131,14 @@ public class CoreGregationItems {
         DOUBLE_DIAMOND_PLATE = REGISTRATE.item("double_diamond_plate", Item::new).lang("Double Diamond Plate").register();
         DOUBLE_EMERALD_PLATE = REGISTRATE.item("double_emerald_plate", Item::new).lang("Double Emerald Plate").register();
         MUD_BRICK = REGISTRATE.item("mud_brick", Item::new).lang("Mud Brick").register();
+        UNFINISHED_BASIC_ELECTRONIC_CIRCUIT = REGISTRATE.item("unfinished_basic_electronic_circuit", Item::new).lang("Unfinished Basic Electronic Circuit").register();
 
+        SLICE_OF_BREAD = REGISTRATE.item("slice_of_bread", Item::new).properties(properties -> properties.food(new FoodProperties.Builder().nutrition(2).saturationMod(0.25f).build())).lang("Slice of Bread").register();
+        TOAST = REGISTRATE.item("toast", Item::new).properties(properties -> properties.food(new FoodProperties.Builder().nutrition(1).saturationMod(0.25f).build())).lang("Toast").register();
+        CUT_BREAD = REGISTRATE.item("cut_bread", Item::new).properties(properties -> properties.food(new FoodProperties.Builder().nutrition(1).saturationMod(0.5f).build())).lang("Cut Bread").register();
+        BUN = REGISTRATE.item("bun", Item::new).properties(properties -> properties.food(new FoodProperties.Builder().nutrition(1).saturationMod(0.25f).build())).lang("Bun").register();
+        PIECE_OF_CHOCOLATE = REGISTRATE.item("piece_of_chocolate", Item::new).properties(properties -> properties.food(new FoodProperties.Builder().nutrition(1).saturationMod(0.5f).build())).lang("Piece Of Chocoalte").register();
+        UNFINISHED_CAKE = REGISTRATE.item("unfinished_cake", Item::new).properties(properties -> properties.food(new FoodProperties.Builder().nutrition(6).saturationMod(0.5f).build())).lang("Unfinished Cake").register();
 
 
 

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "coregregation:item/unfinished_basic_electronic_circuit"
+  }
+}

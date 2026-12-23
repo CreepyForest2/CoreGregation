@@ -30,7 +30,7 @@ public class MissingMappings {
         event.getAllMappings(Registries.BLOCK).forEach(MissingMappings::remapBlocks);
         event.getAllMappings(Registries.BLOCK_ENTITY_TYPE).forEach(MissingMappings::remapBlockEntities);
     }
-
+    @SuppressWarnings("deprecated")
 
 
     private static void remapItems(MissingMappingsEvent.Mapping<Item> mapping) {
@@ -58,6 +58,7 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("kubejs:double_diamond_plate"))) mapping.remap(CoreGregationItems.DOUBLE_DIAMOND_PLATE.get());
         if (mapping.getKey().equals(new ResourceLocation("kubejs:double_emerald_plate"))) mapping.remap(CoreGregationItems.DOUBLE_EMERALD_PLATE.get());
         if (mapping.getKey().equals(new ResourceLocation("kubejs:mud_brick"))) mapping.remap(CoreGregationItems.MUD_BRICK.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:unfinished_basic_electronic_circuit"))) mapping.remap(CoreGregationItems.UNFINISHED_BASIC_ELECTRONIC_CIRCUIT.get());
 
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_pickaxe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.PICKAXE).get().asItem());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_axe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.AXE).get().asItem());
@@ -69,7 +70,12 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_chestplate"))) mapping.remap(GTMaterialItems.ARMOR_ITEMS.get(Copper, ArmorItem.Type.CHESTPLATE).get());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_leggings"))) mapping.remap(GTMaterialItems.ARMOR_ITEMS.get(Copper, ArmorItem.Type.LEGGINGS).get());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_boots"))) mapping.remap(GTMaterialItems.ARMOR_ITEMS.get(Copper, ArmorItem.Type.BOOTS).get());
-
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:slice_of_bread"))) mapping.remap(CoreGregationItems.SLICE_OF_BREAD.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:toast"))) mapping.remap(CoreGregationItems.TOAST.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:cut_bread"))) mapping.remap(CoreGregationItems.CUT_BREAD.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:bun"))) mapping.remap(CoreGregationItems.BUN.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:piece_of_chocolate"))) mapping.remap(CoreGregationItems.PIECE_OF_CHOCOLATE.get());
+        if (mapping.getKey().equals(new ResourceLocation("kubejs:unfinished_cake"))) mapping.remap(CoreGregationItems.UNFINISHED_CAKE.get());
 
 
         if (mapping.getKey().equals(new ResourceLocation("gregtech:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getItem());

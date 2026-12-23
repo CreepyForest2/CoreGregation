@@ -69,6 +69,12 @@ public class CoreGregationCreativeModeTabs {
                         output.accept(CoreGregationItems.DOUBLE_DIAMOND_PLATE.get());
                         output.accept(CoreGregationItems.DOUBLE_EMERALD_PLATE.get());
                         output.accept(CoreGregationItems.MUD_BRICK.get());
+                        output.accept(CoreGregationItems.SLICE_OF_BREAD.get());
+                        output.accept(CoreGregationItems.TOAST.get());
+                        output.accept(CoreGregationItems.CUT_BREAD.get());
+                        output.accept(CoreGregationItems.BUN.get());
+                        output.accept(CoreGregationItems.PIECE_OF_CHOCOLATE.get());
+                        output.accept(CoreGregationItems.UNFINISHED_CAKE.get());
                     })
                     .build());
     public static final RegistryObject<CreativeModeTab> COREGREGATION_TOOLS_TAB = CREATIVE_MODE_TABS.register("coregregation_tools_tab",
@@ -113,7 +119,6 @@ public class CoreGregationCreativeModeTabs {
                         output.accept(FirearmAssembler.FirearmAssembler.getBlock());
                         output.accept(SiliconCrucible.SiliconCrucible.getBlock());
                         output.accept(WaferStepper.WaferStepper.getBlock());
-
                     })
                     .build());
 

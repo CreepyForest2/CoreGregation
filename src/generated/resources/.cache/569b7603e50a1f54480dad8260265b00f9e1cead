@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-23T00:31:34.1095389	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+// 1.20.1	2026-12-23T12:55:58.4674175	Registrate Provider for coregregation [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
 09577893109becf7d92608d352814351e8b23ec6 assets/coregregation/blockstates/bloomery.json
 8e36a11e7d8aaceec693847f58cb01662328d581 assets/coregregation/blockstates/casing_assembling_mechanism.json
 0e3323ffcd4d3ca1b4c3f33392292f6de0570d60 assets/coregregation/blockstates/casing_production_line.json
@@ -31,8 +31,8 @@ fc604d7ad7866df6aee30a7292f80486172a13cf assets/coregregation/blockstates/uv_bra
 1ca066133021460fcff6d80f8c8fda5c4e6ae1c6 assets/coregregation/blockstates/uxv_brass_puncher.json
 0cff862f8e53571181a03cf50df88725e02654dd assets/coregregation/blockstates/wafer_stepper.json
 a6246a465c13763a0b55c514a71e26928323f848 assets/coregregation/blockstates/zpm_brass_puncher.json
-5b18598ff344e73887e0c40376b1bd2a88c79638 assets/coregregation/lang/en_ud.json
-31ee8c05d41690100500fbdf44bd2b3e1356728e assets/coregregation/lang/en_us.json
+2aa4707949d90b8f2a5779e3a2e88d8c3c343565 assets/coregregation/lang/en_ud.json
+3a24281fe65b5c247dc480af9b8b7cd5262d209c assets/coregregation/lang/en_us.json
 d784cdac7d96945d55cb982913eb7ea335bc0dd7 assets/coregregation/models/block/machine/bloomery.json
 0a3e43d84404f453cf85df0e0c1920ab0c954bda assets/coregregation/models/block/machine/casing_production_line.json
 57942460cbbd946da33147860b92bc54407c5c1b assets/coregregation/models/block/machine/cooking_pot.json
@@ -69,6 +69,7 @@ dde7a1010bd71a3d8c4ced0f095847c8762d5c1e assets/coregregation/models/item/big_br
 29f7d8dc1089d95c0f057a784665b1e43f437213 assets/coregregation/models/item/big_copper_bullet_disk.json
 b0ee30e5790b53c67391f37ae194718ae38d14f2 assets/coregregation/models/item/big_steel_casing_disk.json
 0c18e8dd03e0cadcf073b13c361869d34915fc48 assets/coregregation/models/item/bloomery.json
+4f4e8c5cfce96a9fc7a6d2028e7db68ae689582f assets/coregregation/models/item/bun.json
 714b4934a610423a91cd93e154437711237cb0ce assets/coregregation/models/item/casing_assembling_mechanism.json
 43d69f7b5db3ce62960190232a611e49340572ad assets/coregregation/models/item/casing_production_line.json
 8e2246a3c85a750304a2a671d1ec12022aac7978 assets/coregregation/models/item/chisel_with_mortar.json
@@ -76,6 +77,7 @@ c0aa29befa949144d55c8f468ba5697f8dd59540 assets/coregregation/models/item/compre
 d3dc385fd8d0a86b4f4b99a52eefb99a5d31846c assets/coregregation/models/item/compressed_seared_brick.json
 5b4decf279e6de96c6b17fa5eec031c75544dd8f assets/coregregation/models/item/cooking_pot.json
 07c1b192163f0259065f9d23509c96dd20a989ed assets/coregregation/models/item/corn_flour.json
+89ed51b94f9aefadce1733f61d66cc5dca19fd93 assets/coregregation/models/item/cut_bread.json
 3acfcda3fa97380cfb07274315dd5d887f88ae7c assets/coregregation/models/item/discord.json
 d48ee6f7296ebafb3db029b920e857f4ddba2573 assets/coregregation/models/item/double_andesite_alloy_sheet.json
 e33332ba2ce4e92fa54be1156f3168860666e291 assets/coregregation/models/item/double_diamond_plate.json
@@ -122,12 +124,14 @@ c2659167a9c1b3764ebe0e4b6ec718e7ab823424 assets/coregregation/models/item/photom
 50fbb12e74697c29f5346a0ec22d51b941e017a3 assets/coregregation/models/item/photomask_ram.json
 26026a320a061d9ae40ae3fadfea2d0823d789ac assets/coregregation/models/item/photomask_soc.json
 43bd1a962b2c77ad7e31a604199b6718a8c9e870 assets/coregregation/models/item/photomask_ulpic.json
+bef6c15d3657545816b8b5e4a55f8f597974a0fc assets/coregregation/models/item/piece_of_chocolate.json
 cb92d6ba19af0b569f2f75a2e324f97f4ddf0fee assets/coregregation/models/item/plant_fiber.json
 e72f0c43534f055ecbdf0626c62d983a14765f35 assets/coregregation/models/item/plant_string.json
 cbad63f5f4b4a640da3852ea65a5ccd63d029c1b assets/coregregation/models/item/porcelain_enameled_steel_casing.json
 c8712f48ca56c1d811df584d49104f082f1b4d99 assets/coregregation/models/item/rubber_belt.json
 6cbdbb57915dffdba85b54a9aa1da06e12eaf232 assets/coregregation/models/item/silicon_crucible.json
 2c57e8bc5cb83d9eaea37e1f5b813db644e5b5c7 assets/coregregation/models/item/silicon_seed_crystal.json
+346193a2f66636cb62686600c7a4a61413565646 assets/coregregation/models/item/slice_of_bread.json
 eb43b58f85fdc7dc93b048db0d4fc9ba1903b2c4 assets/coregregation/models/item/small_brass_casing_disk.json
 f02c808a6c3bd45d15adfa2f26287de1e486fa6a assets/coregregation/models/item/small_copper_bullet_disk.json
 393e3dd185863053c28a2461fa876fddd89db1a0 assets/coregregation/models/item/small_steel_casing_disk.json
@@ -140,9 +144,12 @@ f0c74fb191eb6dbe4f8263b75b4292085b97ef58 assets/coregregation/models/item/steam_
 0d776508b596ee33fb89b2c0419695a3f39d4fa7 assets/coregregation/models/item/steam_ore_washing_plant.json
 6b727b86ef4da680c6c81c466ff58f592b04b9a7 assets/coregregation/models/item/steam_sucker.json
 2f2c973683cfb01f4d1bcb3ed9bebfab41e5a024 assets/coregregation/models/item/stone_brick.json
+ba9733b345ac064118096fe011f42e3cb7fa5dd6 assets/coregregation/models/item/toast.json
 a87f673ae399efd8ce05abdb82bb585bd92ad1de assets/coregregation/models/item/uev_brass_puncher.json
 95026bd5539885feeb363357efb91d6d2903e81d assets/coregregation/models/item/uhv_brass_puncher.json
 a170c83e94e6d5d9bb0a112b76101f56dfe6b227 assets/coregregation/models/item/uiv_brass_puncher.json
+cae3622f133ba7255b29248555773880f7039bc1 assets/coregregation/models/item/unfinished_basic_electronic_circuit.json
+fb3ea14c9472aad114438b1ef100cd2734c38170 assets/coregregation/models/item/unfinished_cake.json
 fbf3368eae8dfa4c3dc6ab18b094f45bd00b567c assets/coregregation/models/item/unfinished_lv_conveyor_module.json
 aafbe9be3b003f0eb30ddd5c25448f444b503987 assets/coregregation/models/item/unfinished_lv_electric_piston.json
 36d8fd2f61e9a3f094205540bb7fb1dae72f7baa assets/coregregation/models/item/unfinished_lv_electric_pump.json
