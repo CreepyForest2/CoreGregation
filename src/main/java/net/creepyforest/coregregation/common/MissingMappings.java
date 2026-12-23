@@ -2,12 +2,18 @@ package net.creepyforest.coregregation.common;
 
 
 
+import com.gregtechceu.gtceu.api.data.chemical.material.info.MaterialFlags;
+import com.gregtechceu.gtceu.api.data.tag.TagPrefix;
 import com.gregtechceu.gtceu.api.item.tool.GTToolType;
+import com.gregtechceu.gtceu.common.data.GTCreativeModeTabs;
+import com.gregtechceu.gtceu.common.data.GTMaterialBlocks;
 import com.gregtechceu.gtceu.common.data.GTMaterialItems;
+import com.gregtechceu.gtceu.common.data.GTMaterials;
 import com.gregtechceu.gtceu.common.item.armor.GTArmorItem;
 import net.creepyforest.coregregation.api.machine.multiblock.primitive.Bloomery;
 import net.creepyforest.coregregation.api.machine.multiblock.primitive.CookingPot;
 import net.creepyforest.coregregation.api.machine.multiblock.primitive.OvenMachine;
+import net.creepyforest.coregregation.api.materials.CoreGregationMaterials;
 import net.creepyforest.coregregation.common.items.CoreGregationItems;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
@@ -15,7 +21,9 @@ import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.material.Fluid;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fluids.FluidType;
 import net.minecraftforge.registries.MissingMappingsEvent;
 
 import static com.gregtechceu.gtceu.common.data.GTMaterials.Copper;
@@ -27,6 +35,7 @@ public class MissingMappings {
     @SubscribeEvent
     public static void remapIds(MissingMappingsEvent event) {
         event.getAllMappings(Registries.ITEM).forEach(MissingMappings::remapItems);
+        event.getAllMappings(Registries.FLUID).forEach(MissingMappings::remapFluids);
         event.getAllMappings(Registries.BLOCK).forEach(MissingMappings::remapBlocks);
         event.getAllMappings(Registries.BLOCK_ENTITY_TYPE).forEach(MissingMappings::remapBlockEntities);
     }
@@ -66,6 +75,55 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_sword"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.SWORD).get().asItem());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_hoe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.HOE).get().asItem());
 
+        //kubejs gt materials
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_nugget"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.nugget, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_rotor"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.rotor, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_ring"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.ring, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:small_andesite_alloy_gear"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.gearSmall, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dust, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:tiny_andesite_alloy_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dustTiny, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_bolt"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.bolt, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_ingot"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.ingot, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_gear"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.gear, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_rod"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.rod, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_plate"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.plate, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_screw"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.screw, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:small_andesite_alloy_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dustSmall, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:double_andesite_alloy_plate"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.plateDouble, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_block"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.block, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_frame"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.frameGt, CoreGregationMaterials.AndesiteAlloy).get().asItem());
+
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_nugget"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.nugget, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dust, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:tiny_industrial_iron_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dustTiny, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_bolt"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.bolt, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_ingot"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.ingot, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_rod"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.rod, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_plate"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.plate, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_screw"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.screw, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:small_industrial_iron_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dustSmall, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:double_industrial_iron_plate"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.plateDouble, CoreGregationMaterials.IndustrialIron).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_block"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.block, CoreGregationMaterials.IndustrialIron).get().asItem());
+
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_nugget"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.nugget, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:double_dark_metal_plate"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.plateDouble, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dust, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:tiny_dark_metal_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dustTiny, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_bolt"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.bolt, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_ingot"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.ingot, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_rod"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.rod, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_plate"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.plate, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_screw"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.screw, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:small_dark_metal_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dustSmall, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_block"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.block, CoreGregationMaterials.DarkMetal).get().asItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:sulfuric_acid_solution_bucket"))) mapping.remap(CoreGregationMaterials.SulfuricAcidSolution.getFluid().getBucket());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:nitric_acid_solution_bucket"))) mapping.remap(CoreGregationMaterials.NitricAcidSolution.getFluid().getBucket());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:mortar_bucket"))) mapping.remap(CoreGregationMaterials.Mortar.getFluid().getBucket());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:nitroglycerin_bucket"))) mapping.remap(CoreGregationMaterials.Nitroglycerin.getFluid().getBucket());
+
+
+
+
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_helmet"))) mapping.remap(GTMaterialItems.ARMOR_ITEMS.get(Copper, ArmorItem.Type.HELMET).get());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_chestplate"))) mapping.remap(GTMaterialItems.ARMOR_ITEMS.get(Copper, ArmorItem.Type.CHESTPLATE).get());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_leggings"))) mapping.remap(GTMaterialItems.ARMOR_ITEMS.get(Copper, ArmorItem.Type.LEGGINGS).get());
@@ -89,12 +147,30 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("gregtech:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getBlock());
         if (mapping.getKey().equals(new ResourceLocation("gregtech:oven"))) mapping.remap(OvenMachine.OVEN.getBlock());
         if (mapping.getKey().equals(new ResourceLocation("farmersdelight:pot"))) mapping.remap(CookingPot.COOKING_POT.getBlock());
+
+
+
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_block"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.block, CoreGregationMaterials.AndesiteAlloy).getDefaultState().getBlock());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_frame"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.frameGt, CoreGregationMaterials.AndesiteAlloy).getDefaultState().getBlock());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:industrial_iron_block"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.block, CoreGregationMaterials.IndustrialIron).getDefaultState().getBlock());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_block"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.block, CoreGregationMaterials.DarkMetal).get());
     }
+
+
 
     private static void remapBlockEntities(MissingMappingsEvent.Mapping<BlockEntityType<?>> mapping) {
         if (mapping.getKey().equals(new ResourceLocation("gregtech:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getBlockEntityType());
         if (mapping.getKey().equals(new ResourceLocation("gregtech:oven"))) mapping.remap(OvenMachine.OVEN.getBlockEntityType());
         if (mapping.getKey().equals(new ResourceLocation("farmersdelight:pot"))) mapping.remap(CookingPot.COOKING_POT.getBlockEntityType());
+    }
+
+
+
+    private static void remapFluids(MissingMappingsEvent.Mapping<Fluid> mapping) {
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:sulfuric_acid_solution"))) mapping.remap(CoreGregationMaterials.SulfuricAcidSolution.getFluid());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:nitric_acid_solution"))) mapping.remap(CoreGregationMaterials.NitricAcidSolution.getFluid());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:mortar"))) mapping.remap(CoreGregationMaterials.Mortar.getFluid());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:nitroglycerin"))) mapping.remap(CoreGregationMaterials.Nitroglycerin.getFluid());
     }
 }
 

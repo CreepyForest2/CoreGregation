@@ -53,6 +53,15 @@ public class CoreGregationMaterials {
     public static Material Alumina;
 
 
+    //kubejs materials port
+    public static Material AndesiteAlloy;
+    public static Material IndustrialIron;
+    public static Material DarkMetal;
+    public static Material SulfuricAcidSolution;
+    public static Material NitricAcidSolution;
+    public static Material Nitroglycerin;
+    public static Material Mortar;
+
 
 
 
@@ -214,6 +223,51 @@ public class CoreGregationMaterials {
                 .buildAndRegister();
 
         //adauga silicon steel in ev ebf kanthal
+
+
+
+
+
+
+
+        AndesiteAlloy = new Material.Builder(CoreGregation.id("andesite_alloy"))
+                .components(GTMaterials.WroughtIron, 9, GTMaterials.Andesite, 1)
+                .ingot()
+                .color(0xC7D2C6)
+                .iconSet(MaterialIconSet.DULL)
+                .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_GEAR, MaterialFlags.GENERATE_ROTOR, MaterialFlags.GENERATE_FRAME, MaterialFlags.GENERATE_BOLT_SCREW, MaterialFlags.GENERATE_SMALL_GEAR)
+                .buildAndRegister();
+        IndustrialIron = new Material.Builder(CoreGregation.id("industrial_iron"))
+                .components(GTMaterials.Iron, 1)
+                .ingot()
+                .color(0x4D4848)
+                .iconSet(MaterialIconSet.BRIGHT)
+                .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW)
+                .buildAndRegister();
+        DarkMetal = new Material.Builder(CoreGregation.id("dark_metal"))
+                .ingot()
+                .color(0x8C8E96)
+                .iconSet(MaterialIconSet.BRIGHT)
+                .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW)
+                .formula("FeC2?")
+                .buildAndRegister();
+        SulfuricAcidSolution = new Material.Builder(CoreGregation.id("sulfuric_acid_solution"))
+                .fluid()
+                .color(0xFFFFB3)
+                .buildAndRegister();
+        NitricAcidSolution = new Material.Builder(CoreGregation.id("nitric_acid_solution"))
+                .fluid()
+                .color(0xFFEB99)
+                .buildAndRegister();
+        Nitroglycerin = new Material.Builder(CoreGregation.id("nitroglycerin"))
+                .fluid()
+                .color(0x405A85)
+                .formula("C3H5O9N3")
+                .buildAndRegister();
+        Mortar = new Material.Builder(CoreGregation.id("mortar"))
+                .fluid()
+                .color(0xCADDE3)
+                .buildAndRegister();
 
 
     }

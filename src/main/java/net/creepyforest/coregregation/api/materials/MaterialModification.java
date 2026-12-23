@@ -32,6 +32,14 @@ public class MaterialModification {
         GTMaterials.Silicon.addFlags(MaterialFlags.GENERATE_FINE_WIRE);
         GTMaterials.Silicon.setMaterialARGB(0xC2C2C2);
         GTMaterials.Silicon.setMaterialSecondaryARGB(0x828282);
+        GTMaterials.Copper.addFlags(MaterialFlags.GENERATE_GEAR);
+        GTMaterials.TreatedWood.addFlags(MaterialFlags.GENERATE_GEAR, MaterialFlags.GENERATE_SMALL_GEAR);
+        GTMaterials.Netherite.addFlags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_DENSE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_GEAR, MaterialFlags.GENERATE_ROTOR, MaterialFlags.GENERATE_FRAME, MaterialFlags.GENERATE_BOLT_SCREW, MaterialFlags.GENERATE_SMALL_GEAR);
+        GTMaterials.Nickel.addFlags(MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW);
+        GTMaterials.Zinc.addFlags(MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW);
+        GTMaterials.Emerald.addFlags(MaterialFlags.GENERATE_BOLT_SCREW);
+        GTMaterials.Nickel.addFlags(MaterialFlags.GENERATE_LONG_ROD);
+        GTMaterials.Invar.addFlags(MaterialFlags.GENERATE_RING);
     }
 
     public static void init() {
