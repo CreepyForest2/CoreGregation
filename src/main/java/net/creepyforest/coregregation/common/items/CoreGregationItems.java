@@ -1,15 +1,11 @@
 package net.creepyforest.coregregation.common.items;
 
-import com.gregtechceu.gtceu.api.item.ComponentItem;
-import com.gregtechceu.gtceu.api.item.component.FoodStats;
-import com.gregtechceu.gtceu.common.data.GTItems;
 import com.tterrag.registrate.util.entry.ItemEntry;
 import com.tterrag.registrate.util.nullness.NonNullBiConsumer;
 import net.creepyforest.coregregation.CoreGregation;
 import net.creepyforest.coregregation.common.CoreGregationCreativeModeTabs;
 import net.creepyforest.coregregation.common.items.special.FireStarterItem;
 import net.minecraft.tags.ItemTags;
-import net.minecraft.world.food.FoodData;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -79,19 +75,22 @@ public class CoreGregationItems {
     public static ItemEntry<Item> CORN_FLOUR;
     public static  ItemEntry<Item> DISCORD;
     public static ItemEntry<Item> GITHUB;
-    public static ItemEntry<Item> CHISEL_WITH_MORTAR;
     public static ItemEntry<Item> TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE;
-    public static final ItemEntry<Item> DOUBLE_DIAMOND_PLATE;
-    public static final ItemEntry<Item> DOUBLE_EMERALD_PLATE;
-    public static final ItemEntry<Item> MUD_BRICK;
-    public static final ItemEntry<Item> UNFINISHED_BASIC_ELECTRONIC_CIRCUIT;
+    public static  ItemEntry<Item> DOUBLE_DIAMOND_PLATE;
+    public static  ItemEntry<Item> DOUBLE_EMERALD_PLATE;
+    public static  ItemEntry<Item> MUD_BRICK;
+    public static  ItemEntry<Item> UNFINISHED_BASIC_ELECTRONIC_CIRCUIT;
+    public static ItemEntry<Item> CHISEL_WITH_MORTAR;
 
-    public static final ItemEntry<Item> SLICE_OF_BREAD;
-    public static final ItemEntry<Item> TOAST;
-    public static final ItemEntry<Item> CUT_BREAD;
-    public static final ItemEntry<Item> BUN;
-    public static final ItemEntry<Item> PIECE_OF_CHOCOLATE;
-    public static final ItemEntry<Item> UNFINISHED_CAKE;
+    public static  ItemEntry<Item> SLICE_OF_BREAD;
+    public static  ItemEntry<Item> TOAST;
+    public static  ItemEntry<Item> CUT_BREAD;
+    public static  ItemEntry<Item> BUN;
+    public static  ItemEntry<Item> PIECE_OF_CHOCOLATE;
+    public static  ItemEntry<Item> UNFINISHED_CAKE;
+
+
+
 
 
 
@@ -127,11 +126,17 @@ public class CoreGregationItems {
         COMPRESSED_SCORCHED_BRICK = REGISTRATE.item("compressed_scorched_brick", Item::new).lang("Compressed Scorched Brick").register();
         SOUR_CREAM_BOWL = REGISTRATE.item("sour_cream_bowl", Item::new).lang("Sour Cream Bowl").register();
         CORN_FLOUR = REGISTRATE.item("corn_flour", Item::new).lang("Corn Flour").register();
-        CHISEL_WITH_MORTAR = REGISTRATE.item("chisel_with_mortar", properties -> new Item(properties.stacksTo(1))).lang("Chisel With Mortar").register();
+        DISCORD = REGISTRATE.item("discord", Item::new).lang("Discord").register();
+        GITHUB = REGISTRATE.item("github", Item::new).lang("GitHub").register();
+        TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE = REGISTRATE.item("2x_wrought_iron_demonstration_image", Item::new).lang("2x Wrought Iron Demonstration Image").register();
         DOUBLE_DIAMOND_PLATE = REGISTRATE.item("double_diamond_plate", Item::new).lang("Double Diamond Plate").register();
         DOUBLE_EMERALD_PLATE = REGISTRATE.item("double_emerald_plate", Item::new).lang("Double Emerald Plate").register();
         MUD_BRICK = REGISTRATE.item("mud_brick", Item::new).lang("Mud Brick").register();
         UNFINISHED_BASIC_ELECTRONIC_CIRCUIT = REGISTRATE.item("unfinished_basic_electronic_circuit", Item::new).lang("Unfinished Basic Electronic Circuit").register();
+        CHISEL_WITH_MORTAR = REGISTRATE.item("chisel_with_mortar", properties -> new Item(properties.stacksTo(1))).lang("Chisel With Mortar").register();
+
+
+
 
         SLICE_OF_BREAD = REGISTRATE.item("slice_of_bread", Item::new).properties(properties -> properties.food(new FoodProperties.Builder().nutrition(2).saturationMod(0.25f).build())).lang("Slice of Bread").register();
         TOAST = REGISTRATE.item("toast", Item::new).properties(properties -> properties.food(new FoodProperties.Builder().nutrition(1).saturationMod(0.25f).build())).lang("Toast").register();
@@ -142,9 +147,16 @@ public class CoreGregationItems {
 
 
 
-        DISCORD = REGISTRATE.item("discord", Item::new).lang("Discord").register();
-        GITHUB = REGISTRATE.item("github", Item::new).lang("GitHub").register();
-        TWO_X_WROUGHT_IRON_DEMONSTRATION_IMAGE = REGISTRATE.item("2x_wrought_iron_demonstration_image", Item::new).lang("2x Wrought Iron Demonstration Image").register();
+
+
+
+
+
+
+
+
+
+
 
 
         //bullet related things

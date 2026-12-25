@@ -53,10 +53,11 @@ public class CoreGregationMaterials {
     public static Material Alumina;
 
 
-    //kubejs materials port
+   //kubejs materials port
     public static Material AndesiteAlloy;
     public static Material IndustrialIron;
     public static Material DarkMetal;
+
     public static Material SulfuricAcidSolution;
     public static Material NitricAcidSolution;
     public static Material Nitroglycerin;
@@ -226,10 +227,6 @@ public class CoreGregationMaterials {
 
 
 
-
-
-
-
         AndesiteAlloy = new Material.Builder(CoreGregation.id("andesite_alloy"))
                 .components(GTMaterials.WroughtIron, 9, GTMaterials.Andesite, 1)
                 .ingot()
@@ -251,6 +248,9 @@ public class CoreGregationMaterials {
                 .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW)
                 .formula("FeC2?")
                 .buildAndRegister();
+
+
+
         SulfuricAcidSolution = new Material.Builder(CoreGregation.id("sulfuric_acid_solution"))
                 .fluid()
                 .color(0xFFFFB3)
@@ -268,7 +268,6 @@ public class CoreGregationMaterials {
                 .fluid()
                 .color(0xCADDE3)
                 .buildAndRegister();
-
 
     }
 }

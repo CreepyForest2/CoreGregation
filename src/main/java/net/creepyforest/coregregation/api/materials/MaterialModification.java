@@ -28,13 +28,15 @@ public class MaterialModification {
                         .enchantability(8)
                         .build());
 
-        //making silicon useless (kinda)
-        GTMaterials.Silicon.addFlags(MaterialFlags.GENERATE_FINE_WIRE);
+
+
         GTMaterials.Silicon.setMaterialARGB(0xC2C2C2);
         GTMaterials.Silicon.setMaterialSecondaryARGB(0x828282);
+
+        GTMaterials.Silicon.addFlags(MaterialFlags.GENERATE_FINE_WIRE);
+        GTMaterials.Netherite.addFlags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_LONG_ROD, MaterialFlags.GENERATE_GEAR, MaterialFlags.GENERATE_ROTOR, MaterialFlags.GENERATE_FRAME, MaterialFlags.GENERATE_BOLT_SCREW, MaterialFlags.GENERATE_SMALL_GEAR);
         GTMaterials.Copper.addFlags(MaterialFlags.GENERATE_GEAR);
         GTMaterials.TreatedWood.addFlags(MaterialFlags.GENERATE_GEAR, MaterialFlags.GENERATE_SMALL_GEAR);
-        GTMaterials.Netherite.addFlags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_DENSE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_GEAR, MaterialFlags.GENERATE_ROTOR, MaterialFlags.GENERATE_FRAME, MaterialFlags.GENERATE_BOLT_SCREW, MaterialFlags.GENERATE_SMALL_GEAR);
         GTMaterials.Nickel.addFlags(MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW);
         GTMaterials.Zinc.addFlags(MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW);
         GTMaterials.Emerald.addFlags(MaterialFlags.GENERATE_BOLT_SCREW);

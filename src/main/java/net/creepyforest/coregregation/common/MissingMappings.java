@@ -69,11 +69,7 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("kubejs:mud_brick"))) mapping.remap(CoreGregationItems.MUD_BRICK.get());
         if (mapping.getKey().equals(new ResourceLocation("kubejs:unfinished_basic_electronic_circuit"))) mapping.remap(CoreGregationItems.UNFINISHED_BASIC_ELECTRONIC_CIRCUIT.get());
 
-        if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_pickaxe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.PICKAXE).get().asItem());
-        if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_axe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.AXE).get().asItem());
-        if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_shovel"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.SHOVEL).get().asItem());
-        if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_sword"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.SWORD).get().asItem());
-        if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_hoe"))) mapping.remap(GTMaterialItems.TOOL_ITEMS.get(Copper, GTToolType.HOE).get().asItem());
+
 
         //kubejs gt materials
         if (mapping.getKey().equals(new ResourceLocation("gtceu:andesite_alloy_nugget"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.nugget, CoreGregationMaterials.AndesiteAlloy).get().asItem());
@@ -116,13 +112,11 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_screw"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.screw, CoreGregationMaterials.DarkMetal).get().asItem());
         if (mapping.getKey().equals(new ResourceLocation("gtceu:small_dark_metal_dust"))) mapping.remap(GTMaterialItems.MATERIAL_ITEMS.get(TagPrefix.dustSmall, CoreGregationMaterials.DarkMetal).get().asItem());
         if (mapping.getKey().equals(new ResourceLocation("gtceu:dark_metal_block"))) mapping.remap(GTMaterialBlocks.MATERIAL_BLOCKS.get(TagPrefix.block, CoreGregationMaterials.DarkMetal).get().asItem());
+
         if (mapping.getKey().equals(new ResourceLocation("gtceu:sulfuric_acid_solution_bucket"))) mapping.remap(CoreGregationMaterials.SulfuricAcidSolution.getFluid().getBucket());
         if (mapping.getKey().equals(new ResourceLocation("gtceu:nitric_acid_solution_bucket"))) mapping.remap(CoreGregationMaterials.NitricAcidSolution.getFluid().getBucket());
         if (mapping.getKey().equals(new ResourceLocation("gtceu:mortar_bucket"))) mapping.remap(CoreGregationMaterials.Mortar.getFluid().getBucket());
         if (mapping.getKey().equals(new ResourceLocation("gtceu:nitroglycerin_bucket"))) mapping.remap(CoreGregationMaterials.Nitroglycerin.getFluid().getBucket());
-
-
-
 
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_helmet"))) mapping.remap(GTMaterialItems.ARMOR_ITEMS.get(Copper, ArmorItem.Type.HELMET).get());
         if (mapping.getKey().equals(new ResourceLocation("simplest_copper_gear:copper_chestplate"))) mapping.remap(GTMaterialItems.ARMOR_ITEMS.get(Copper, ArmorItem.Type.CHESTPLATE).get());
@@ -136,16 +130,16 @@ public class MissingMappings {
         if (mapping.getKey().equals(new ResourceLocation("kubejs:unfinished_cake"))) mapping.remap(CoreGregationItems.UNFINISHED_CAKE.get());
 
 
-        if (mapping.getKey().equals(new ResourceLocation("gregtech:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getItem());
-        if (mapping.getKey().equals(new ResourceLocation("gregtech:oven"))) mapping.remap(OvenMachine.OVEN.getItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getItem());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:oven"))) mapping.remap(OvenMachine.OVEN.getItem());
         if (mapping.getKey().equals(new ResourceLocation("farmersdelight:pot"))) mapping.remap(CookingPot.COOKING_POT.getItem());
     }
 
 
 
     private static void remapBlocks(MissingMappingsEvent.Mapping<Block> mapping) {
-        if (mapping.getKey().equals(new ResourceLocation("gregtech:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getBlock());
-        if (mapping.getKey().equals(new ResourceLocation("gregtech:oven"))) mapping.remap(OvenMachine.OVEN.getBlock());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getBlock());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:oven"))) mapping.remap(OvenMachine.OVEN.getBlock());
         if (mapping.getKey().equals(new ResourceLocation("farmersdelight:pot"))) mapping.remap(CookingPot.COOKING_POT.getBlock());
 
 
@@ -159,8 +153,8 @@ public class MissingMappings {
 
 
     private static void remapBlockEntities(MissingMappingsEvent.Mapping<BlockEntityType<?>> mapping) {
-        if (mapping.getKey().equals(new ResourceLocation("gregtech:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getBlockEntityType());
-        if (mapping.getKey().equals(new ResourceLocation("gregtech:oven"))) mapping.remap(OvenMachine.OVEN.getBlockEntityType());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:bloomery"))) mapping.remap(Bloomery.BLOOMERY.getBlockEntityType());
+        if (mapping.getKey().equals(new ResourceLocation("gtceu:oven"))) mapping.remap(OvenMachine.OVEN.getBlockEntityType());
         if (mapping.getKey().equals(new ResourceLocation("farmersdelight:pot"))) mapping.remap(CookingPot.COOKING_POT.getBlockEntityType());
     }
 
