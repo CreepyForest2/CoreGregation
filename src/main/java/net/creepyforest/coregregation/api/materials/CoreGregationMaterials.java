@@ -120,7 +120,7 @@ public class CoreGregationMaterials {
 
         SiliconCarbide = new Material.Builder(CoreGregation.id("silicon_carbide"))
                 .components(GTMaterials.Silicon, 1, GTMaterials.Carbon, 1)
-                .ingot()
+                .ingot().fluid()
                 .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
                 .color(0x616161).secondaryColor(0x404040).iconSet(MaterialIconSet.METALLIC)
                 .buildAndRegister();
@@ -128,7 +128,7 @@ public class CoreGregationMaterials {
         //silicon
         PolySi = new Material.Builder(CoreGregation.id("polycrystalline_silicon"))
                 .components(GTMaterials.Silicon, 1)
-                .ingot().blast(1800)
+                .ingot().blast(1800).fluid()
                 .flags(MaterialFlags.GENERATE_LONG_ROD, MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_FINE_WIRE)
                 .color(0x9C9C9C).secondaryColor(0x303030).iconSet(MaterialIconSet.METALLIC)
                 .buildAndRegister();
@@ -229,20 +229,20 @@ public class CoreGregationMaterials {
 
         AndesiteAlloy = new Material.Builder(CoreGregation.id("andesite_alloy"))
                 .components(GTMaterials.WroughtIron, 9, GTMaterials.Andesite, 1)
-                .ingot()
+                .ingot().fluid()
                 .color(0xC7D2C6)
                 .iconSet(MaterialIconSet.DULL)
                 .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_GEAR, MaterialFlags.GENERATE_ROTOR, MaterialFlags.GENERATE_FRAME, MaterialFlags.GENERATE_BOLT_SCREW, MaterialFlags.GENERATE_SMALL_GEAR)
                 .buildAndRegister();
         IndustrialIron = new Material.Builder(CoreGregation.id("industrial_iron"))
                 .components(GTMaterials.Iron, 1)
-                .ingot()
+                .ingot().fluid()
                 .color(0x4D4848)
                 .iconSet(MaterialIconSet.BRIGHT)
                 .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW)
                 .buildAndRegister();
         DarkMetal = new Material.Builder(CoreGregation.id("dark_metal"))
-                .ingot()
+                .ingot().fluid()
                 .color(0x8C8E96)
                 .iconSet(MaterialIconSet.BRIGHT)
                 .flags(MaterialFlags.GENERATE_PLATE, MaterialFlags.GENERATE_ROD, MaterialFlags.GENERATE_BOLT_SCREW)
@@ -252,20 +252,20 @@ public class CoreGregationMaterials {
 
 
         SulfuricAcidSolution = new Material.Builder(CoreGregation.id("sulfuric_acid_solution"))
-                .fluid()
+                .liquid()
                 .color(0xFFFFB3)
                 .buildAndRegister();
         NitricAcidSolution = new Material.Builder(CoreGregation.id("nitric_acid_solution"))
-                .fluid()
+                .liquid()
                 .color(0xFFEB99)
                 .buildAndRegister();
         Nitroglycerin = new Material.Builder(CoreGregation.id("nitroglycerin"))
-                .fluid()
+                .liquid()
                 .color(0x405A85)
                 .formula("C3H5O9N3")
                 .buildAndRegister();
         Mortar = new Material.Builder(CoreGregation.id("mortar"))
-                .fluid()
+                .liquid()
                 .color(0xCADDE3)
                 .buildAndRegister();
 
